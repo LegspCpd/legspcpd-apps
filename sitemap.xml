@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://apps.legspcpd.top/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://apps.legspcpd.top/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://apps.legspcpd.top/en/"/>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://apps.legspcpd.top/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://apps.legspcpd.top/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://apps.legspcpd.top/en/privacy/"/>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://apps.legspcpd.top/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://apps.legspcpd.top/terms/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://apps.legspcpd.top/en/terms/"/>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://apps.legspcpd.top/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://apps.legspcpd.top/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://apps.legspcpd.top/"/>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://apps.legspcpd.top/en/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://apps.legspcpd.top/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://apps.legspcpd.top/privacy/"/>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://apps.legspcpd.top/en/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://apps.legspcpd.top/en/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://apps.legspcpd.top/terms/"/>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+</urlset>

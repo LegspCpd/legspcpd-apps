@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隐私政策 — LegspCpd Apps</title>
+<meta name="description" content="LegspCpd Apps 隐私政策：收集哪些信息、用来做什么、保存多久、怎么删除，以及 Cookie 偏好和第三方登录说明。">
+<link rel="canonical" href="https://apps.legspcpd.top/privacy/">
+<link rel="alternate" hreflang="zh-CN" href="https://apps.legspcpd.top/privacy/">
+<link rel="alternate" hreflang="en" href="https://apps.legspcpd.top/en/privacy/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0d0f0e">
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#0d0f0e;--panel:#141816;--border:#222a25;
+  --green:#2f6b4f;--green-deep:#1e3d2f;--green-hi:#3c8560;
+  --link:#6fae8a;--text:#d6dcd8;--muted:#8b968f;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+a{color:var(--link);text-decoration:underline;text-underline-offset:2px}
+a:hover{color:#8fd0ad}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header.site{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:baseline;justify-content:space-between;padding:18px 0;border-bottom:1px solid var(--border)}
+.brand{font-weight:600;letter-spacing:.2px;color:var(--text);text-decoration:none}
+header.site nav{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px}
+main{padding:36px 0 20px}
+h1{font-size:1.9rem;line-height:1.3;margin:0 0 8px;font-weight:600;letter-spacing:.2px}
+h2{font-size:1.25rem;line-height:1.4;margin:44px 0 12px;font-weight:600;padding-bottom:8px;border-bottom:1px solid var(--border)}
+h3{font-size:1.02rem;margin:26px 0 8px;font-weight:600}
+p,ul,ol{margin:0 0 14px}
+ul,ol{padding-left:1.3em}
+li{margin:4px 0}
+.lead{font-size:1.06rem}
+.muted{color:var(--muted)}
+.small{font-size:.9rem}
+code{font-family:var(--mono);font-size:.92em}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.94rem}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--border)}
+th{color:var(--muted);font-weight:600;white-space:nowrap}
+th:first-child,td:first-child{padding-left:0}
+th:last-child,td:last-child{padding-right:0}
+.table-wrap{overflow-x:auto}
+.note{background:var(--panel);border:1px solid var(--border);border-left:3px solid var(--green);padding:14px 16px;margin:18px 0}
+.note p:last-child{margin-bottom:0}
+.todo{background:var(--green-deep);color:#e2efe8;padding:0 4px;border-radius:3px}
+.cookie-actions{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
+.cookie-actions button{font:inherit;font-size:.9rem;padding:7px 14px;border-radius:4px;border:1px solid var(--border);background:transparent;color:var(--text);cursor:pointer}
+.cookie-actions button:hover{border-color:var(--green)}
+.cookie-actions button.primary{background:var(--green);border-color:var(--green);color:#f2f7f4}
+.cookie-actions button.primary:hover{background:var(--green-hi)}
+footer.site{margin-top:56px;padding:24px 0 40px;border-top:1px solid var(--border);font-size:.9rem;color:var(--muted)}
+footer.site nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:12px}
+footer.site a{color:var(--muted)}
+footer.site a:hover{color:var(--link)}
+.cookie-bar{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:760px;margin:0 auto;background:#121714;border:1px solid var(--border);box-shadow:0 6px 28px rgba(0,0,0,.45);padding:14px 16px;border-radius:6px;font-size:.9rem}
+.cookie-bar[hidden]{display:none}
+.cookie-bar p{margin:0 0 6px}
+@media(max-width:600px){
+  h1{font-size:1.6rem}
+  h2{font-size:1.14rem;margin-top:36px}
+  table{font-size:.88rem}
+  th,td{padding:8px 6px}
+  .cookie-bar{left:10px;right:10px;bottom:10px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site">
+  <a class="brand" href="/">LegspCpd Apps</a>
+  <nav>
+    <a href="/">首页</a>
+    <a href="/privacy/">隐私政策</a>
+    <a href="/terms/">服务条款</a>
+    <a href="mailto:me@legspcpd.top">联系邮箱</a>
+    <a href="/en/privacy/" hreflang="en" lang="en">English</a>
+  </nav>
+</header>
+
+<main>
+  <h1>隐私政策</h1>
+  <p class="small muted">生效日期：2026-12-07</p>
+
+  <p class="lead">这份政策管的是 <span class="mono">apps.legspcpd.top</span> 和它下面的所有服务。简单说：我只收集提供服务必需的信息，不出售，不做广告投放，你可以随时查、改、删或者注销。</p>
+  <p class="lead">我在页面上用了几种访问统计工具（Google Analytics、Microsoft Clarity、Yandex Metrica、Meta Pixel、Umami、Cloudflare Web Analytics）。它们默认不加载，你在页面底部选“允许匿名统计”之后才会启用。</p>
+
+  <h2>1. 谁在处理你的信息</h2>
+  <ul>
+    <li>处理者：LegspCpd（个人）</li>
+    <li>联系邮箱：<a href="mailto:me@legspcpd.top">me@legspcpd.top</a></li>
+    <li>生效日期：2026-12-07</li>
+    <li>适用范围：apps.legspcpd.top 及其下的服务</li>
+  </ul>
+
+  <h2>2. 我收集哪些信息</h2>
+
+  <h3>2.1 注册信息</h3>
+  <p>用邮箱注册时，我保存你的邮箱、昵称，以及密码的加密摘要。密码本身不保存，我也看不到。如果你只用第三方账号登录，可能没有密码。</p>
+
+  <h3>2.2 第三方登录拿到的东西</h3>
+  <div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>平台</th><th>权限</th><th>拿到的资料</th><th>做什么用</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Google</td><td><code>openid</code> <code>email</code> <code>profile</code></td><td>账号 ID、邮箱、姓名、头像</td><td>识别账号，显示昵称和头像</td></tr>
+      <tr><td>Microsoft</td><td><code>openid</code> <code>profile</code> <code>email</code> <code>User.Read</code></td><td>账号 ID、邮箱、姓名、头像</td><td>识别账号，显示昵称和头像</td></tr>
+      <tr><td>Yandex</td><td><code>login:email</code> <code>login:info</code></td><td>账号 ID、邮箱、姓名、头像</td><td>识别账号，显示昵称和头像</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>除了上面这些，不会读取你的邮件、网盘文件、日历、通讯录或其他数据。</p>
+
+  <h3>2.3 设备与日志信息</h3>
+  <p>访问本站时，服务器会记录 IP 地址、浏览器类型和版本、操作系统、访问时间、请求路径和错误信息。这些用来排查故障、防滥用。日志保留 30 天。</p>
+
+  <h3>2.4 支付与订单信息</h3>
+  <p>有付费服务时，我记录订单号、商品或服务名称、金额、币种、支付状态、支付时间，以及支付渠道返回的交易流水号。</p>
+  <p><strong>本站不保存银行卡号、CVV、支付密码。</strong>这些由支付渠道直接处理，本站只收到支付结果通知。</p>
+
+  <h3>2.5 你主动发给我的内容</h3>
+  <p>你发来的邮件、反馈和表单内容，我只用来处理你提出的问题。处理完会删除，法律要求保留的除外。</p>
+
+  <h2>3. 用来做什么</h2>
+  <ul>
+    <li>提供和维持服务：登录、识别账号、保存你的设置。</li>
+    <li>安全：防滥用、排查故障、处理异常请求。</li>
+    <li>付费与售后：开通服务、对账、退款、开发票或凭证。</li>
+    <li>访问统计：只在你同意之后进行。</li>
+    <li>遵守法律和监管要求。</li>
+  </ul>
+  <p>不用于广告投放，不出售，不和第三方登录的数据合并做用户画像。</p>
+
+  <h2>4. 保存多久，怎么删除</h2>
+  <div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>数据</th><th>保存期限</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>账号信息</td><td>账号存续期间；注销后 30 天内删除或匿名化</td></tr>
+      <tr><td>访问日志</td><td>30 天</td></tr>
+      <tr><td>订单与交易记录</td><td>自交易完成起 3 年（法律要求的账簿和交易记录保存期限）</td></tr>
+      <tr><td>Cookie 偏好</td><td>180 天，到期重新询问</td></tr>
+      <tr><td>邮件往来</td><td>处理完问题后删除，法律要求保留的除外</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p><strong>删除方式</strong>：在账号设置里注销，或者发邮件到 <a href="mailto:me@legspcpd.top">me@legspcpd.top</a>，写明账号邮箱和要删除的内容。邮件申请会在 15 个工作日内处理。注销后，法律要求保留的交易记录会单独保存到期限届满，然后删除。</p>
+
+  <h2>5. 会不会共享给别人</h2>
+  <ul>
+    <li>不出售个人信息。</li>
+    <li>只在下面几种情况下共享：提供服务所必需（支付渠道、邮件发送、服务器与存储）、法律要求、你明确同意。</li>
+    <li>共享时只给完成那件事所需的最少信息。</li>
+    <li>通过第三方登录拿到的资料不会发给任何分析工具，也不会和它们的数据合并。</li>
+  </ul>
+
+  <h2>6. 数据存放在哪里</h2>
+  <p>我的服务器和数据存放在中国大陆以外。使用本站，表示你知道并接受这一点。跨境传输按中国法律的相关规定处理，具体规定列在首页的<a href="/#policies">政策与规则</a>里。</p>
+
+  <h2>7. 你的权利</h2>
+  <p>你可以随时：</p>
+  <ul>
+    <li>查阅、复制你的个人信息；</li>
+    <li>更正不准确的信息；</li>
+    <li>删除信息，或者注销账号；</li>
+    <li>撤回之前给出的同意；</li>
+    <li>获取一份你的数据副本。</li>
+  </ul>
+  <p>方式是发邮件到 <a href="mailto:me@legspcpd.top">me@legspcpd.top</a>，写清账号邮箱和请求内容，必要时我会先核实身份。15 个工作日内处理。撤回同意不影响撤回之前已经进行的处理。</p>
+
+  <h2>8. 未成年人</h2>
+  <p>本站不面向 14 周岁以下的儿童。不满 14 周岁的，请不要注册或使用。未成年人使用付费功能，需要监护人同意。如果我发现在没有监护人同意的情况下收集了不满 14 周岁儿童的信息，会尽快删除。</p>
+
+  <h2>9. 安全措施</h2>
+  <p>密码只存加密摘要；页面通过 HTTPS 传输；后台访问有权限控制；我会定期检查依赖和日志。没有任何系统能保证绝对安全，我不做这种承诺。</p>
+
+  <h2>10. 数据泄露时怎么告知</h2>
+  <p>如果发生泄露，我会在确认后尽快告诉受影响的用户：泄露了什么、可能有什么影响、我做了什么、你可以做什么。按规定需要向主管部门报告的，会同时报告。</p>
+
+  <h2>11. 第三方登录专项说明</h2>
+
+  <h3>Google</h3>
+  <p>申请的权限是 <code>openid</code>、<code>email</code>、<code>profile</code>，只用来识别账号、显示昵称和头像。资料保存到账号注销，或你撤销授权为止。撤销地址：<a href="https://myaccount.google.com/permissions" rel="noopener">Google 账号的第三方授权管理页</a>。</p>
+  <div class="note">
+    <p>LegspCpd Apps 对从 Google API 获取的信息的使用和转移，将遵守 Google API 服务用户数据政策，包括有限使用要求。</p>
+    <p>具体来说：</p>
+    <ul>
+      <li>只用来向用户提供或改进面向用户的功能；</li>
+      <li>不用于广告，包括再营销；</li>
+      <li>不转让给第三方，除非为提供功能所必需、遵守法律，或得到用户明确同意；</li>
+      <li>不会有人工读取，除非用户明确同意、出于安全调查、法律要求，或者数据已经聚合、匿名化；</li>
+      <li>不用于训练通用的 AI 或机器学习模型；</li>
+      <li>不用于生成未经当事人同意的私密图像。</li>
+    </ul>
+  </div>
+
+  <h3>Microsoft</h3>
+  <p>申请的权限是 <code>openid</code>、<code>profile</code>、<code>email</code>、<code>User.Read</code>。用途只有识别账号、读取邮箱和姓名、显示头像。不读取邮件、日历、通讯录或 OneDrive 文件。资料保存到账号注销或你撤销授权为止。撤销地址：<a href="https://account.live.com/consent/Manage" rel="noopener">Microsoft 账号的应用和网站管理页</a>。</p>
+
+  <h3>Yandex</h3>
+  <p>申请的权限是 <code>login:email</code>、<code>login:info</code>。用途只有识别账号、读取邮箱、姓名和头像。不读取邮件、云盘或其他 Yandex 服务里的数据。资料保存到账号注销或你撤销授权为止。撤销地址：<a href="https://id.yandex.com/security/apps" rel="noopener">Yandex ID 的第三方应用页</a>。</p>
+
+  <h3>三个平台之间</h3>
+  <p>Google、Microsoft、Yandex 的数据各自独立处理，不互相合并，不交叉使用，不用于用户画像。</p>
+
+  <h2 id="cookies">12. Cookie 与数据分析</h2>
+  <p>为了保证服务稳定运行、了解访问情况，本站使用的第三方服务平台可能会收集和分析部分访问数据（IP、设备信息、访问时间、页面请求），由对应平台按自己的隐私政策处理。这些统计默认不加载。</p>
+  <p>本站没有广告投放，也不出售数据。下面按四类列出 Cookie 和类似的本地存储。</p>
+  <div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>类别</th><th>用在哪</th><th>默认状态</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>严格必要</td><td>登录状态、安全校验、Cookie 偏好本身</td><td>开启。关掉就没法正常使用</td></tr>
+      <tr><td>功能</td><td>语言、主题偏好（如果该服务提供）</td><td>开启。只记你的选择</td></tr>
+      <tr><td>统计</td><td>Google Analytics、Umami、Cloudflare Web Analytics</td><td>关闭。你点“允许匿名统计”后才启用</td></tr>
+      <tr><td>广告与定向</td><td>Meta Pixel，只用来了解访问来源</td><td>关闭。你点“允许匿名统计”后才启用</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>在用的统计工具</h3>
+  <div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>工具</th><th>用途</th><th>收集什么</th><th>保存期限</th><th>怎么退出</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Google Analytics</td>
+        <td>统计页面访问、来源和大致地区</td>
+        <td>页面、来源、设备类型、浏览器、近似位置、Cookie 标识</td>
+        <td>默认 14 个月，以账户设置为准</td>
+        <td>在 Cookie 偏好里选“仅必要”，或装 <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">GA 退出插件</a></td>
+      </tr>
+      <tr>
+        <td>Microsoft Clarity</td>
+        <td>看页面上的点击、滚动和会话回放，用来找问题</td>
+        <td>页面交互、点击、滚动、设备信息；输入框内容被遮盖</td>
+        <td>13 个月</td>
+        <td>在 Cookie 偏好里选“仅必要”</td>
+      </tr>
+      <tr>
+        <td>Yandex Metrica（含 Webvisor）</td>
+        <td>访问统计和会话回放</td>
+        <td>页面、来源、设备信息、页面交互；输入框内容被遮盖</td>
+        <td>按账户里的保留设置</td>
+        <td>在 Cookie 偏好里选“仅必要”</td>
+      </tr>
+      <tr>
+        <td>Meta Pixel</td>
+        <td>了解访问来源，向 Meta 发送页面访问事件</td>
+        <td>页面访问事件、浏览器和设备信息、Cookie 标识</td>
+        <td>由 Meta 按其政策决定</td>
+        <td>在 Cookie 偏好里选“仅必要”</td>
+      </tr>
+      <tr>
+        <td>Umami（自建）</td>
+        <td>匿名访问统计</td>
+        <td>页面、来源、设备类型；不使用 Cookie，不记录个人身份</td>
+        <td>按服务器上的设置</td>
+        <td>在 Cookie 偏好里选“仅必要”</td>
+      </tr>
+      <tr>
+        <td>Cloudflare Web Analytics</td>
+        <td>匿名访问统计</td>
+        <td>页面、来源、设备类型；不使用 Cookie</td>
+        <td>按该服务的设置</td>
+        <td>在 Cookie 偏好里选“仅必要”</td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="small muted">具体期限以对应工具后台的设置为准。各工具的条款和隐私说明，链接在首页的<a href="/#policies">政策与规则</a>里。</p>
+
+  <h3>会话回放</h3>
+  <p>Microsoft Clarity 和 Yandex Metrica 的 Webvisor 会记录你在页面上的操作（点击、滚动、鼠标移动），用来发现排版和交互问题。输入框里的内容会被遮盖，不会记录你填的密码、邮箱或其他文字。这两个功能默认关闭，只有你允许匿名统计之后才启用。</p>
+
+  <h3>Meta Pixel</h3>
+  <p>Meta Pixel 会把页面访问事件发给 Meta，用来了解访问来源。它默认关闭。</p>
+
+  <h3>不会发生的事</h3>
+  <ul>
+    <li>不会把通过 Google、Microsoft、Yandex 登录拿到的邮箱、姓名、账号 ID 发送给任何分析工具。</li>
+    <li>登录页、账号设置页、支付页不加载 Meta Pixel，也不加载会话回放。</li>
+    <li>不会把统计数据和你的账号关联起来。</li>
+  </ul>
+
+  <h3>Do Not Track</h3>
+  <p>浏览器 Do Not Track：本站目前不响应这个信号。是否加载统计，由页面底部的 Cookie 偏好决定。<span class="todo">【待确认：如果你希望改为响应 DNT，我会改成“响应”，并在用户开启 DNT 时不加载任何统计。】</span></p>
+
+  <h2>13. 必要的本地存储</h2>
+  <p>这些东西不装就没法正常用，所以默认开启。</p>
+  <div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>名称</th><th>用途</th><th>存在哪里</th><th>有效期</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>登录会话</td><td>保持登录状态</td><td>Cookie（HttpOnly）</td><td>会话期间；勾选“记住我”时最长 30 天</td></tr>
+      <tr><td>语言偏好</td><td>记住你选的中文或英文</td><td>Cookie 或 localStorage</td><td>1 年</td></tr>
+      <tr><td>主题偏好</td><td>记住深色或浅色（如果该服务提供）</td><td>localStorage</td><td>1 年</td></tr>
+      <tr><td>Cookie 偏好</td><td>记住你对统计的选择</td><td>localStorage</td><td>180 天</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>14. Cookie 偏好控制</h2>
+  <p>页面底部有一条提示，两个按钮：“仅必要”和“允许匿名统计”。选择只存在你的浏览器里，180 天后会重新询问。页脚的“Cookie 偏好”随时可以重新打开。</p>
+  <p>选“仅必要”时，统计、会话回放和 Meta Pixel 都不会加载。选“允许匿名统计”只表示你允许这类统计，不涉及登录和账号数据。</p>
+  <div class="note">
+    <p>你现在就可以在这里改：</p>
+    <div class="cookie-actions">
+      <button type="button" data-consent="necessary">仅必要</button>
+      <button type="button" class="primary" data-consent="analytics">允许匿名统计</button>
+    </div>
+    <p class="small muted">当前状态：<span id="consent-state">读取中</span></p>
+  </div>
+
+  <h2>15. 政策更新</h2>
+  <p>改这份政策时，我会更新页面顶部的生效日期。涉及你权利的重要改动，会通过站内提示或邮件提前告诉你。</p>
+
+  <h2>16. 投诉与联系</h2>
+  <p>对个人信息的处理有疑问或者不满，先发邮件到 <a href="mailto:me@legspcpd.top">me@legspcpd.top</a>，我会在 15 个工作日内回复。你也可以向网信、市场监管等部门投诉。</p>
+
+  <h2>17. 适用对象</h2>
+  <p>本站不面向欧盟和英国用户。</p>
+</main>
+
+<footer class="site">
+  <nav>
+    <a href="/">首页</a>
+    <a href="/privacy/">隐私政策</a>
+    <a href="/terms/">服务条款</a>
+    <a href="#" data-consent-open>Cookie 偏好</a>
+    <a href="mailto:me@legspcpd.top">me@legspcpd.top</a>
+  </nav>
+  <p>运营者：LegspCpd（个人）<br>联系邮箱：me@legspcpd.top</p>
+</footer>
+</div>
+
+<div class="cookie-bar" id="cookie-bar" hidden>
+  <p>本站默认只加载必要的本地存储。你允许匿名统计之后，才会启用访问统计和会话回放。</p>
+  <div class="cookie-actions">
+    <button type="button" data-consent="necessary">仅必要</button>
+    <button type="button" class="primary" data-consent="analytics">允许匿名统计</button>
+  </div>
+  <p class="small muted">选择保存在你的浏览器里，有效期 180 天。</p>
+</div>
+
+<script>
+(function(){
+  var KEY='legspcpd_cookie_choice';
+  var MAX=180*24*60*60*1000;
+  function read(){
+    try{
+      var raw=localStorage.getItem(KEY);
+      if(!raw) return null;
+      var o=JSON.parse(raw);
+      if(!o||(o.level!=='analytics'&&o.level!=='necessary')||typeof o.ts!=='number') return null;
+      if(Date.now()-o.ts>MAX){localStorage.removeItem(KEY);return null;}
+      return o.level;
+    }catch(e){return null;}
+  }
+  function render(){
+    var state=document.getElementById('consent-state');
+    var lv=read();
+    if(state) state.textContent=lv?(lv==='analytics'?'允许匿名统计':'仅必要'):'还没有选择，默认仅必要';
+    var bar=document.getElementById('cookie-bar');
+    if(bar) bar.hidden=!!lv;
+  }
+  var api={
+    get:function(){return read()||'necessary';},
+    decided:function(){return read()!==null;},
+    set:function(level){
+      if(level!=='analytics'&&level!=='necessary') return;
+      try{localStorage.setItem(KEY,JSON.stringify({level:level,ts:Date.now()}));}catch(e){}
+      document.documentElement.setAttribute('data-consent',level);
+      render();
+      try{window.dispatchEvent(new CustomEvent('legspcpd:consent',{detail:{level:level}}));}catch(e){}
+    },
+    open:function(){
+      var bar=document.getElementById('cookie-bar');
+      if(bar) bar.hidden=false;
+    }
+  };
+  window.LegspCpdConsent=api;
+  document.documentElement.setAttribute('data-consent',api.get());
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('[data-consent]'):null;
+    if(el){api.set(el.getAttribute('data-consent'));return;}
+    var op=e.target.closest?e.target.closest('[data-consent-open]'):null;
+    if(op){e.preventDefault();api.open();}
+  });
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',render);}else{render();}
+})();
+</script>
+</body>
+</html>

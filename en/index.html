@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LegspCpd Apps</title>
+<meta name="description" content="LegspCpd Apps is the front page for a set of web tools and services run by LegspCpd. Sign-in scopes, data use, paid services and site rules.">
+<link rel="canonical" href="https://apps.legspcpd.top/en/">
+<link rel="alternate" hreflang="en" href="https://apps.legspcpd.top/en/">
+<link rel="alternate" hreflang="zh-CN" href="https://apps.legspcpd.top/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0d0f0e">
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#0d0f0e;--panel:#141816;--border:#222a25;
+  --green:#2f6b4f;--green-deep:#1e3d2f;--green-hi:#3c8560;
+  --link:#6fae8a;--text:#d6dcd8;--muted:#8b968f;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+a{color:var(--link);text-decoration:underline;text-underline-offset:2px}
+a:hover{color:#8fd0ad}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header.site{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:baseline;justify-content:space-between;padding:18px 0;border-bottom:1px solid var(--border)}
+.brand{font-weight:600;letter-spacing:.2px;color:var(--text);text-decoration:none}
+header.site nav{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px}
+main{padding:36px 0 20px}
+h1{font-size:1.9rem;line-height:1.3;margin:0 0 12px;font-weight:600;letter-spacing:.2px}
+h2{font-size:1.25rem;line-height:1.4;margin:44px 0 12px;font-weight:600;padding-bottom:8px;border-bottom:1px solid var(--border)}
+h3{font-size:1.02rem;margin:26px 0 8px;font-weight:600}
+p,ul,ol{margin:0 0 14px}
+ul,ol{padding-left:1.3em}
+li{margin:4px 0}
+.lead{font-size:1.06rem}
+.muted{color:var(--muted)}
+.small{font-size:.9rem}
+code{font-family:var(--mono);font-size:.92em}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.94rem}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--border)}
+th{color:var(--muted);font-weight:600;white-space:nowrap}
+th:first-child,td:first-child{padding-left:0}
+th:last-child,td:last-child{padding-right:0}
+.table-wrap{overflow-x:auto}
+.note{background:var(--panel);border:1px solid var(--border);border-left:3px solid var(--green);padding:14px 16px;margin:18px 0}
+.note p:last-child{margin-bottom:0}
+.todo{background:var(--green-deep);color:#e2efe8;padding:0 4px;border-radius:3px}
+.cookie-actions{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
+.cookie-actions button{font:inherit;font-size:.9rem;padding:7px 14px;border-radius:4px;border:1px solid var(--border);background:transparent;color:var(--text);cursor:pointer}
+.cookie-actions button:hover{border-color:var(--green)}
+.cookie-actions button.primary{background:var(--green);border-color:var(--green);color:#f2f7f4}
+.cookie-actions button.primary:hover{background:var(--green-hi)}
+footer.site{margin-top:56px;padding:24px 0 40px;border-top:1px solid var(--border);font-size:.9rem;color:var(--muted)}
+footer.site nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:12px}
+footer.site a{color:var(--muted)}
+footer.site a:hover{color:var(--link)}
+.cookie-bar{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:760px;margin:0 auto;background:#121714;border:1px solid var(--border);box-shadow:0 6px 28px rgba(0,0,0,.45);padding:14px 16px;border-radius:6px;font-size:.9rem}
+.cookie-bar[hidden]{display:none}
+.cookie-bar p{margin:0 0 6px}
+@media(max-width:600px){
+  h1{font-size:1.6rem}
+  h2{font-size:1.14rem;margin-top:36px}
+  table{font-size:.88rem}
+  th,td{padding:8px 6px}
+  .cookie-bar{left:10px;right:10px;bottom:10px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site">
+  <a class="brand" href="/en/">LegspCpd Apps</a>
+  <nav>
+    <a href="/en/">Home</a>
+    <a href="/en/privacy/">Privacy Policy</a>
+    <a href="/en/terms/">Terms of Service</a>
+    <a href="mailto:me@legspcpd.top">Contact</a>
+    <a href="/" hreflang="zh-CN" lang="zh-CN">中文</a>
+  </nav>
+</header>
+
+<main>
+  <h1>LegspCpd Apps</h1>
+  <p class="lead">This is the front page for a set of web tools and services I run myself. It only explains what this site is; each service has its own page.</p>
+
+  <h2>What this site is</h2>
+  <p>LegspCpd Apps is run by me as an individual, at <span class="mono">apps.legspcpd.top</span>. The services under this domain change from time to time. Below is only a summary by type. Which services exist and how each one works is described on that service's own page.</p>
+  <ul>
+    <li>Files and storage: upload, download, temporary sharing.</li>
+    <li>Mail and forms: sending and receiving mail, collecting form replies.</li>
+    <li>Online tools: small utilities for everyday use.</li>
+    <li>Blog and documents: writing and hosting documents.</li>
+    <li>Paid services: some services have paid plans. See the payment section below.</li>
+  </ul>
+  <p class="muted">Services under this site change from time to time. The page of each service is the authoritative source.</p>
+
+  <h2>Third-party sign-in</h2>
+  <p>Only some services support signing in with Google, Microsoft or Yandex. Other services use email registration, or need no sign-in at all.</p>
+  <p>When you sign in with a third-party account, I only read the basic profile below, to identify your account and show your name and avatar.</p>
+  <div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>Provider</th><th>Scopes</th><th>Data received</th><th>Purpose</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Google</td><td><code>openid</code> <code>email</code> <code>profile</code></td><td>Account ID, email, name, avatar</td><td>Identify the account, show name and avatar</td></tr>
+      <tr><td>Microsoft</td><td><code>openid</code> <code>profile</code> <code>email</code> <code>User.Read</code></td><td>Account ID, email, name, avatar</td><td>Identify the account, show name and avatar</td></tr>
+      <tr><td>Yandex</td><td><code>login:email</code> <code>login:info</code></td><td>Account ID, email, name, avatar</td><td>Identify the account, show name and avatar</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>I do not read your mail, cloud drive files, calendar, contacts or any other data. Sign-in is used for identity only.</p>
+  <p>To revoke access, use the provider's own page:</p>
+  <ul>
+    <li>Google: <a href="https://myaccount.google.com/permissions" rel="noopener">third-party access page</a></li>
+    <li>Microsoft: <a href="https://account.live.com/consent/Manage" rel="noopener">apps and services page</a></li>
+    <li>Yandex: <a href="https://id.yandex.com/security/apps" rel="noopener">third-party apps page</a></li>
+  </ul>
+
+  <h2>How data is used</h2>
+  <ul>
+    <li>I do not sell user data and do not use it for advertising.</li>
+    <li>Google: LegspCpd Apps' use and transfer to any other app of information received from Google APIs will adhere to the Google API Services User Data Policy, including the Limited Use requirements.</li>
+    <li>I do not use any platform's API to create, distribute or process private images of a person without their consent, including AI-generated content.</li>
+  </ul>
+  <p>Details on what is collected, how long it is kept and how to delete it are in the <a href="/en/privacy/">Privacy Policy</a>.</p>
+
+  <h2>Paid services</h2>
+  <p>Some services are paid. Price, currency and the final amount are shown on the purchase page. Payment happens on the payment provider's page. This site does not store card numbers, CVV codes or payment passwords; it only receives the payment result. Accepted methods: <span class="todo">[To be confirmed]</span>.</p>
+  <p>Refunds and payment problems are covered in <a href="/en/terms/#payment">section 5 of the Terms of Service</a>.</p>
+
+  <h2 id="policies">Policies and rules</h2>
+  <p>These are the laws and platform policies I follow. Names link to the official pages.</p>
+
+  <h3>Laws of mainland China</h3>
+  <ul>
+    <li><a href="https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm" rel="noopener">Personal Information Protection Law</a>: how personal information is collected, used, stored and transferred. Main basis for the Privacy Policy.</li>
+    <li><a href="https://www.cac.gov.cn/2025-12/29/c_1768735112911946.htm" rel="noopener">Cybersecurity Law</a> (amended 2025, effective 1 January 2026): basic requirements for network operation and network information security.</li>
+    <li><a href="https://www.cac.gov.cn/2021-06/11/c_1624994566919140.htm" rel="noopener">Data Security Law</a>: data processing activities and data security duties.</li>
+    <li><a href="https://www.cac.gov.cn/2018-09/01/c_1123362506.htm" rel="noopener">E-Commerce Law</a>: online sales and online service activities. Applies to the paid services here.</li>
+    <li><a href="https://www.gov.cn/ldhd/2013-10/25/content_2515324.htm" rel="noopener">Law on Protection of Consumer Rights and Interests</a>: consumers' rights to information, choice and returns. Basis for the refund rules.</li>
+    <li><a href="https://www.gov.cn/gongbao/content/2021/content_5602020.htm" rel="noopener">Measures for the Supervision of Online Transactions</a>: information disclosure and personal information protection for online traders.</li>
+    <li><a href="https://www.cac.gov.cn/2023-10/24/c_1699806932316206.htm" rel="noopener">Regulations on the Protection of Minors in Cyberspace</a>: protection requirements for minors, related to registration and paid features.</li>
+    <li><a href="https://www.cac.gov.cn/2024-03/22/c_1712776611775634.htm" rel="noopener">Provisions on Promoting and Regulating Cross-Border Data Flows</a>: rules on data leaving mainland China. My servers and data are outside mainland China; these provisions are referenced for that.</li>
+  </ul>
+
+  <h3>Platform policies</h3>
+  <ul>
+    <li><a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>: how data received from Google APIs may be used, including Limited Use. Followed here.</li>
+    <li><a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>: how Google itself handles data.</li>
+    <li><a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google Analytics opt-out add-on</a>: a browser add-on if you do not want Google Analytics to measure you.</li>
+    <li><a href="https://privacy.microsoft.com/privacystatement" rel="noopener">Microsoft Privacy Statement</a>: how Microsoft itself handles data.</li>
+    <li><a href="https://www.microsoft.com/servicesagreement" rel="noopener">Microsoft Services Agreement</a>: terms for Microsoft accounts and services.</li>
+    <li><a href="https://clarity.microsoft.com/terms" rel="noopener">Microsoft Clarity Terms</a>: terms for the Clarity analytics tool.</li>
+    <li><a href="https://yandex.com/legal/confidential/" rel="noopener">Yandex Privacy Policy</a>: how Yandex itself handles data.</li>
+    <li><a href="https://yandex.com/legal/rules/" rel="noopener">Yandex User Agreement</a>: terms for using Yandex services.</li>
+    <li><a href="https://yandex.com/legal/metrica_termsofuse/" rel="noopener">Yandex Metrica Terms of Use</a>: terms for the Metrica analytics tool.</li>
+    <li><a href="https://www.facebook.com/privacy/policy/" rel="noopener">Meta Privacy Policy</a>: how Meta itself handles data.</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>Email <a href="mailto:me@legspcpd.top">me@legspcpd.top</a>. Requests about personal information are usually answered within 15 working days.</p>
+</main>
+
+<footer class="site">
+  <nav>
+    <a href="/en/">Home</a>
+    <a href="/en/privacy/">Privacy Policy</a>
+    <a href="/en/terms/">Terms of Service</a>
+    <a href="#" data-consent-open>Cookie preferences</a>
+    <a href="mailto:me@legspcpd.top">me@legspcpd.top</a>
+  </nav>
+  <p>Operated by LegspCpd (individual)<br>Contact: me@legspcpd.top</p>
+  <p>This site is not intended for users in the EU or the UK.</p>
+</footer>
+</div>
+
+<div class="cookie-bar" id="cookie-bar" hidden>
+  <p>This site loads only strictly necessary local storage by default. Analytics and session replay start only if you allow anonymous statistics.</p>
+  <div class="cookie-actions">
+    <button type="button" data-consent="necessary">Necessary only</button>
+    <button type="button" class="primary" data-consent="analytics">Allow anonymous statistics</button>
+  </div>
+  <p class="small muted">Your choice is stored in this browser for 180 days. See the <a href="/en/privacy/#cookies">Privacy Policy</a>.</p>
+</div>
+
+<script>
+(function(){
+  var KEY='legspcpd_cookie_choice';
+  var MAX=180*24*60*60*1000;
+  function read(){
+    try{
+      var raw=localStorage.getItem(KEY);
+      if(!raw) return null;
+      var o=JSON.parse(raw);
+      if(!o||(o.level!=='analytics'&&o.level!=='necessary')||typeof o.ts!=='number') return null;
+      if(Date.now()-o.ts>MAX){localStorage.removeItem(KEY);return null;}
+      return o.level;
+    }catch(e){return null;}
+  }
+  function render(){
+    var state=document.getElementById('consent-state');
+    var lv=read();
+    if(state) state.textContent=lv?(lv==='analytics'?'Anonymous statistics allowed':'Necessary only'):'No choice yet; necessary only by default';
+    var bar=document.getElementById('cookie-bar');
+    if(bar) bar.hidden=!!lv;
+  }
+  var api={
+    get:function(){return read()||'necessary';},
+    decided:function(){return read()!==null;},
+    set:function(level){
+      if(level!=='analytics'&&level!=='necessary') return;
+      try{localStorage.setItem(KEY,JSON.stringify({level:level,ts:Date.now()}));}catch(e){}
+      document.documentElement.setAttribute('data-consent',level);
+      render();
+      try{window.dispatchEvent(new CustomEvent('legspcpd:consent',{detail:{level:level}}));}catch(e){}
+    },
+    open:function(){
+      var bar=document.getElementById('cookie-bar');
+      if(bar) bar.hidden=false;
+    }
+  };
+  window.LegspCpdConsent=api;
+  document.documentElement.setAttribute('data-consent',api.get());
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('[data-consent]'):null;
+    if(el){api.set(el.getAttribute('data-consent'));return;}
+    var op=e.target.closest?e.target.closest('[data-consent-open]'):null;
+    if(op){e.preventDefault();api.open();}
+  });
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',render);}else{render();}
+})();
+</script>
+</body>
+</html>

@@ -183,6 +183,24 @@ footer.site a:hover{color:var(--link)}
   <p>This data is kept until the account is closed or you revoke access. Revoke it in the account settings of the provider you used to sign in. After that, no new data is fetched.</p>
   <p>Data from different third-party accounts is processed separately, not merged, not cross-used and not used for profiling.</p>
 
+  <h3>Google API Services user data</h3>
+  <p>Some services support signing in with a Google account. Sign-in requests only the three scopes below and does not access Gmail, Google Drive, Calendar, Contacts or other Google data.</p>
+  <div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>Scope</th><th>Data received</th><th>Purpose</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><code>openid</code></td><td>Account ID</td><td>Identify the account</td></tr>
+      <tr><td><code>email</code></td><td>Email address</td><td>Identify the account, contact you</td></tr>
+      <tr><td><code>profile</code></td><td>Name, avatar</td><td>Show your nickname and avatar</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>LegspCpd Apps' use and transfer of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+  <p>The information is used only to provide and improve the sign-in and account features you use; not for advertising, including retargeting; not transferred to third parties except when necessary to provide a feature, to comply with law, or with your explicit consent; not read by humans except with your explicit consent, for security investigations, when required by law, or when aggregated and anonymised; not used to train general AI or machine learning models; and not used to create, distribute or process non-consensual intimate imagery (NCII).</p>
+  <p>Data is kept until the account is closed or you revoke access. Revoke at <a href="https://myaccount.google.com/permissions" rel="noopener">Google's third-party access page</a>.</p>
+
   <h2 id="cookies">12. Cookies and analytics</h2>
   <p>To keep the services running and understand traffic, third-party platforms used by this site may collect and analyse some visit data (IP, device information, access time, page requests) under their own privacy policies. Analytics is not loaded by default.</p>
   <p>This site does not run advertising and does not sell data. Cookies and similar local storage are grouped into four categories below.</p>

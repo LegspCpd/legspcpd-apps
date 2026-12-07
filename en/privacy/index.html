@@ -114,21 +114,41 @@ footer.site a:hover{color:var(--link)}
     </tbody>
   </table>
   </div>
-  <p>Nothing else is read: no mail, cloud drive files, calendar, contacts or other data.</p>
+  <p>Basic sign-in uses only the items above. It does not read your mail, cloud drive files, calendar, contacts or browser bookmarks.</p>
 
-  <h3>2.3 Device and log data</h3>
+  <h3 id="extra-scopes">2.3 Extra permissions (requested per service)</h3>
+  <p>If a service needs more data to work, the permission is requested separately on the consent screen. Each item can be refused on its own, and refusing does not affect basic sign-in. The types involved may include:</p>
+  <div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>Type</th><th>Purpose</th><th>Required</th><th>How to stop</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Mail content</td><td>Show, search or send the messages you specify in a mail-related service</td><td>No, only when that service needs it</td><td>Revoke on the provider's page, or disconnect in the service</td></tr>
+      <tr><td>Cloud drive and files</td><td>Read or save files you select</td><td>No</td><td>Same as above</td></tr>
+      <tr><td>Calendar</td><td>Show or write the events you specify</td><td>No</td><td>Same as above</td></tr>
+      <tr><td>Contacts</td><td>Read the contacts you select, to fill in recipients or sharing targets</td><td>No</td><td>Same as above</td></tr>
+      <tr><td>Browser bookmarks</td><td>Import or organise the bookmarks you select, for bookmark tools</td><td>No</td><td>Disable the browser extension, or delete imported data in the service</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Mail content, contacts, bookmarks and precise location are sensitive personal information. I process them only with your separate consent and only when the feature actually needs them. They are not used for advertising or profiling, not provided to third parties, and not used to train general AI models.</p>
+  <p>The exact scope name, purpose and retention period are stated on that service's consent screen and settings page, which control. You can revoke access at any time; after that no new data is fetched. Content already synced can be deleted in the service, or by email request.</p>
+
+  <h3>2.4 Device and log data</h3>
   <p>When you visit, the server records IP address, browser type and version, operating system, access time, request path and error messages. This is used to diagnose faults and prevent abuse. Logs are kept for 30 days.</p>
 
-  <h3>2.4 Payment and order data</h3>
+  <h3>2.5 Payment and order data</h3>
   <p>For paid services I record the order number, product or service name, amount, currency, payment status, payment time and the transaction reference returned by the payment provider.</p>
   <p><strong>This site does not store card numbers, CVV codes or payment passwords.</strong> Those are handled directly by the payment provider. This site only receives the payment result.</p>
 
-  <h3>2.5 What you send me</h3>
+  <h3>2.6 What you send me</h3>
   <p>Emails, feedback and form messages you send are used only to deal with your request. They are deleted when the request is resolved, unless the law requires them to be kept.</p>
 
   <h2>3. Why I use it</h2>
   <ul>
     <li>To provide and maintain the services: sign-in, account identification, saving your settings.</li>
+    <li>To provide the extra features you choose to enable, such as reading mail, files, calendar, contacts or bookmarks.</li>
     <li>Security: preventing abuse, diagnosing faults, handling abnormal requests.</li>
     <li>Payment and after-sales: activating services, reconciliation, refunds, invoices or receipts.</li>
     <li>Analytics: only after you consent.</li>
@@ -158,7 +178,7 @@ footer.site a:hover{color:var(--link)}
     <li>I do not sell personal information.</li>
     <li>Sharing happens only when needed to provide a service (payment provider, email delivery, servers and storage), when required by law, or with your explicit consent.</li>
     <li>Only the minimum information needed for that purpose is shared.</li>
-    <li>Data from third-party sign-in is never sent to analytics tools or merged with their data.</li>
+    <li>Data obtained through third-party authorisation, including mail, files and contacts, is never sent to analytics tools or merged with their data.</li>
   </ul>
 
   <h2>6. Where data is stored</h2>
@@ -188,6 +208,7 @@ footer.site a:hover{color:var(--link)}
 
   <h3>Google</h3>
   <p>Scopes are <code>openid</code>, <code>email</code> and <code>profile</code>. They are used only to identify the account and show your name and avatar. Data is kept until the account is closed or you revoke access. Revoke at <a href="https://myaccount.google.com/permissions" rel="noopener">Google's third-party access page</a>.</p>
+  <p>If a service needs to read Gmail, Drive, Calendar or Contacts, that permission is requested separately on the consent screen and is subject to the same Limited Use requirements. It is not used for advertising or to train general AI models.</p>
   <div class="note">
     <p>LegspCpd Apps' use and transfer to any other app of information received from Google APIs will adhere to the Google API Services User Data Policy, including the Limited Use requirements.</p>
     <p>In practice:</p>
@@ -202,13 +223,13 @@ footer.site a:hover{color:var(--link)}
   </div>
 
   <h3>Microsoft</h3>
-  <p>Scopes are <code>openid</code>, <code>profile</code>, <code>email</code> and <code>User.Read</code>. They are used only to identify the account, read email address and name, and show the avatar. No mail, calendar, contacts or OneDrive files are read. Data is kept until the account is closed or you revoke access. Revoke at <a href="https://account.live.com/consent/Manage" rel="noopener">Microsoft's apps and services page</a>.</p>
+  <p>Scopes are <code>openid</code>, <code>profile</code>, <code>email</code> and <code>User.Read</code>. They are used only to identify the account, read email address and name, and show the avatar. Basic sign-in does not read mail, calendar, contacts or OneDrive files. Services that need that data request permissions such as <code>Mail.Read</code>, <code>Files.Read</code>, <code>Calendars.Read</code> or <code>Contacts.Read</code> separately, with the purpose stated on the consent screen. Data is kept until the account is closed or you revoke access. Revoke at <a href="https://account.live.com/consent/Manage" rel="noopener">Microsoft's apps and services page</a>.</p>
 
   <h3>Yandex</h3>
-  <p>Scopes are <code>login:email</code> and <code>login:info</code>. They are used only to identify the account and read email address, name and avatar. No mail, cloud drive or other Yandex data is read. Data is kept until the account is closed or you revoke access. Revoke at <a href="https://id.yandex.com/security/apps" rel="noopener">Yandex ID's third-party apps page</a>.</p>
+  <p>Scopes are <code>login:email</code> and <code>login:info</code>. They are used only to identify the account and read email address, name and avatar. Basic sign-in does not read mail, cloud drive or other Yandex data. Services that need mail or cloud drive access request it separately, with the purpose stated on the consent screen. Data is kept until the account is closed or you revoke access. Revoke at <a href="https://id.yandex.com/security/apps" rel="noopener">Yandex ID's third-party apps page</a>.</p>
 
   <h3>Between providers</h3>
-  <p>Google, Microsoft and Yandex data are processed separately. They are not merged, not cross-used and not used for profiling.</p>
+  <p>Google, Microsoft and Yandex data are processed separately. They are not merged, not cross-used and not used for profiling. Mail, files, contacts and similar content obtained through extra permissions is not merged with sign-in data from the three providers.</p>
 
   <h2 id="cookies">12. Cookies and analytics</h2>
   <p>To keep the services running and understand traffic, third-party platforms used by this site may collect and analyse some visit data (IP, device information, access time, page requests) under their own privacy policies. Analytics is not loaded by default.</p>
@@ -289,7 +310,8 @@ footer.site a:hover{color:var(--link)}
 
   <h3>What does not happen</h3>
   <ul>
-    <li>Email, name or account ID from Google, Microsoft or Yandex sign-in is never sent to any analytics tool.</li>
+    <li>Email, name, account ID, mail content or file content obtained through Google, Microsoft or Yandex authorisation is never sent to any analytics tool.</li>
+    <li>Data from extra permissions is not used for advertising or to train general AI models.</li>
     <li>The sign-in page, account settings page and payment page load neither Meta Pixel nor session replay.</li>
     <li>Analytics data is not linked to your account.</li>
   </ul>

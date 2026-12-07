@@ -114,21 +114,41 @@ footer.site a:hover{color:var(--link)}
     </tbody>
   </table>
   </div>
-  <p>除了上面这些，不会读取你的邮件、网盘文件、日历、通讯录或其他数据。</p>
+  <p>基础登录只拿上面这几项，不读取你的邮件、网盘文件、日历、通讯录或浏览器收藏夹。</p>
 
-  <h3>2.3 设备与日志信息</h3>
+  <h3 id="extra-scopes">2.3 额外权限（按服务单独申请）</h3>
+  <p>如果某个服务需要更多数据才做得成，会在授权页单独申请，每一项都能单独拒绝，拒绝不影响基础登录。可能涉及的类型：</p>
+  <div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>类型</th><th>用来做什么</th><th>是否必需</th><th>怎么停止</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>邮件内容</td><td>在邮件类服务里显示、搜索、发送你指定的邮件</td><td>否，只有该服务需要时才申请</td><td>在平台授权页撤销，或在站内断开连接</td></tr>
+      <tr><td>云盘与文件</td><td>读取或保存你选择的文件</td><td>否</td><td>同上</td></tr>
+      <tr><td>日历</td><td>显示或写入你指定的日程</td><td>否</td><td>同上</td></tr>
+      <tr><td>通讯录</td><td>读取你选择的联系人，用来填写收件人或分享对象</td><td>否</td><td>同上</td></tr>
+      <tr><td>浏览器收藏夹</td><td>导入或整理你选择的收藏，用在书签类工具里</td><td>否</td><td>在浏览器扩展里停用，或在站内删除导入的数据</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>邮件内容、通讯录、收藏夹、精确位置这类信息属于敏感个人信息。只有你单独同意、并且功能确实需要时，我才会处理。处理时不用于广告，不用于用户画像，不向第三方提供，也不用于训练通用的 AI 模型。</p>
+  <p>每项权限的具体名称、用途和保存期限，会在该服务的授权页和设置页写明，以那里为准。你可以随时撤销授权，撤销后我不再获取新数据；已经同步下来的内容，可以在服务里删除，或者发邮件要求删除。</p>
+
+  <h3>2.4 设备与日志信息</h3>
   <p>访问本站时，服务器会记录 IP 地址、浏览器类型和版本、操作系统、访问时间、请求路径和错误信息。这些用来排查故障、防滥用。日志保留 30 天。</p>
 
-  <h3>2.4 支付与订单信息</h3>
+  <h3>2.5 支付与订单信息</h3>
   <p>有付费服务时，我记录订单号、商品或服务名称、金额、币种、支付状态、支付时间，以及支付渠道返回的交易流水号。</p>
   <p><strong>本站不保存银行卡号、CVV、支付密码。</strong>这些由支付渠道直接处理，本站只收到支付结果通知。</p>
 
-  <h3>2.5 你主动发给我的内容</h3>
+  <h3>2.6 你主动发给我的内容</h3>
   <p>你发来的邮件、反馈和表单内容，我只用来处理你提出的问题。处理完会删除，法律要求保留的除外。</p>
 
   <h2>3. 用来做什么</h2>
   <ul>
     <li>提供和维持服务：登录、识别账号、保存你的设置。</li>
+    <li>提供你主动启用的额外功能，比如读取邮件、文件、日历、通讯录或收藏夹。</li>
     <li>安全：防滥用、排查故障、处理异常请求。</li>
     <li>付费与售后：开通服务、对账、退款、开发票或凭证。</li>
     <li>访问统计：只在你同意之后进行。</li>
@@ -158,7 +178,7 @@ footer.site a:hover{color:var(--link)}
     <li>不出售个人信息。</li>
     <li>只在下面几种情况下共享：提供服务所必需（支付渠道、邮件发送、服务器与存储）、法律要求、你明确同意。</li>
     <li>共享时只给完成那件事所需的最少信息。</li>
-    <li>通过第三方登录拿到的资料不会发给任何分析工具，也不会和它们的数据合并。</li>
+    <li>通过第三方授权拿到的资料（含邮件、文件、联系人等）不会发给任何分析工具，也不会和它们的数据合并。</li>
   </ul>
 
   <h2>6. 数据存放在哪里</h2>
@@ -188,6 +208,7 @@ footer.site a:hover{color:var(--link)}
 
   <h3>Google</h3>
   <p>申请的权限是 <code>openid</code>、<code>email</code>、<code>profile</code>，只用来识别账号、显示昵称和头像。资料保存到账号注销，或你撤销授权为止。撤销地址：<a href="https://myaccount.google.com/permissions" rel="noopener">Google 账号的第三方授权管理页</a>。</p>
+  <p>如果某个服务需要读 Gmail、云盘、日历或通讯录，会在授权页单独申请，遵守同样的有限使用要求，不用于广告，也不用于训练通用 AI 模型。</p>
   <div class="note">
     <p>LegspCpd Apps 对从 Google API 获取的信息的使用和转移，将遵守 Google API 服务用户数据政策，包括有限使用要求。</p>
     <p>具体来说：</p>
@@ -202,13 +223,13 @@ footer.site a:hover{color:var(--link)}
   </div>
 
   <h3>Microsoft</h3>
-  <p>申请的权限是 <code>openid</code>、<code>profile</code>、<code>email</code>、<code>User.Read</code>。用途只有识别账号、读取邮箱和姓名、显示头像。不读取邮件、日历、通讯录或 OneDrive 文件。资料保存到账号注销或你撤销授权为止。撤销地址：<a href="https://account.live.com/consent/Manage" rel="noopener">Microsoft 账号的应用和网站管理页</a>。</p>
+  <p>申请的权限是 <code>openid</code>、<code>profile</code>、<code>email</code>、<code>User.Read</code>。用途只有识别账号、读取邮箱和姓名、显示头像。基础登录不读取邮件、日历、通讯录或 OneDrive 文件。需要这些数据的功能会单独申请 <code>Mail.Read</code>、<code>Files.Read</code>、<code>Calendars.Read</code>、<code>Contacts.Read</code> 这类权限，并在授权页写明用途。资料保存到账号注销或你撤销授权为止。撤销地址：<a href="https://account.live.com/consent/Manage" rel="noopener">Microsoft 账号的应用和网站管理页</a>。</p>
 
   <h3>Yandex</h3>
-  <p>申请的权限是 <code>login:email</code>、<code>login:info</code>。用途只有识别账号、读取邮箱、姓名和头像。不读取邮件、云盘或其他 Yandex 服务里的数据。资料保存到账号注销或你撤销授权为止。撤销地址：<a href="https://id.yandex.com/security/apps" rel="noopener">Yandex ID 的第三方应用页</a>。</p>
+  <p>申请的权限是 <code>login:email</code>、<code>login:info</code>。用途只有识别账号、读取邮箱、姓名和头像。基础登录不读取邮件、云盘或其他 Yandex 服务里的数据。需要读邮件或云盘的服务会单独申请，并在授权页写明用途。资料保存到账号注销或你撤销授权为止。撤销地址：<a href="https://id.yandex.com/security/apps" rel="noopener">Yandex ID 的第三方应用页</a>。</p>
 
   <h3>三个平台之间</h3>
-  <p>Google、Microsoft、Yandex 的数据各自独立处理，不互相合并，不交叉使用，不用于用户画像。</p>
+  <p>Google、Microsoft、Yandex 的数据各自独立处理，不互相合并，不交叉使用，不用于用户画像。通过额外权限拿到的邮件、文件、联系人等内容，也不会和三个平台的登录资料合并。</p>
 
   <h2 id="cookies">12. Cookie 与数据分析</h2>
   <p>为了保证服务稳定运行、了解访问情况，本站使用的第三方服务平台可能会收集和分析部分访问数据（IP、设备信息、访问时间、页面请求），由对应平台按自己的隐私政策处理。这些统计默认不加载。</p>
@@ -289,7 +310,8 @@ footer.site a:hover{color:var(--link)}
 
   <h3>不会发生的事</h3>
   <ul>
-    <li>不会把通过 Google、Microsoft、Yandex 登录拿到的邮箱、姓名、账号 ID 发送给任何分析工具。</li>
+    <li>不会把通过 Google、Microsoft、Yandex 授权拿到的邮箱、姓名、账号 ID、邮件内容或文件内容发送给任何分析工具。</li>
+    <li>额外权限拿到的数据不用于广告，也不用于训练通用的 AI 模型。</li>
     <li>登录页、账号设置页、支付页不加载 Meta Pixel，也不加载会话回放。</li>
     <li>不会把统计数据和你的账号关联起来。</li>
   </ul>

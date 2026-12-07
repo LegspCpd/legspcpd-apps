@@ -116,25 +116,10 @@ footer.site a:hover{color:var(--link)}
   </div>
   <p>基础登录只拿上面这几项，不读取你的邮件、网盘文件、日历、通讯录或浏览器收藏夹。</p>
 
-  <h3 id="extra-scopes">2.3 浏览器收藏夹同步（lc-chromium）</h3>
-  <p>我做的浏览器 lc-chromium 可以把收藏夹同步到你的账号。这里说的收藏夹，是浏览器本机保存的书签，不是 Google、Microsoft 或 Yandex 账号里的数据。同步不经过这三家的接口，登录只用来确认这是你的账号。</p>
-  <div class="table-wrap">
-  <table>
-    <thead>
-      <tr><th>项目</th><th>内容</th></tr>
-    </thead>
-    <tbody>
-      <tr><td>同步什么</td><td>收藏夹的网址、标题、所在文件夹、添加或修改时间，以及用来区分设备的标识</td></tr>
-      <tr><td>不读什么</td><td>浏览历史、密码、Cookie、表单内容、下载记录、扩展数据</td></tr>
-      <tr><td>什么时候读</td><td>只在你打开同步开关并确认之后。关掉后不再上传</td></tr>
-      <tr><td>存在哪里</td><td>我的服务器，按账号隔离。存放地点见第 6 节</td></tr>
-      <tr><td>保存多久</td><td>账号存续期间；删除收藏夹或关闭同步后，服务器上的对应数据 30 天内删除</td></tr>
-      <tr><td>怎么删除</td><td>在浏览器里删除后同步一次，或在账号设置里清空同步数据，或发邮件申请</td></tr>
-    </tbody>
-  </table>
-  </div>
-  <p>收藏夹能反映你的兴趣和关注。我只在你同意后同步，不用于广告，不用于用户画像，不向第三方提供，也不用于训练通用的 AI 模型。如果开启端到端加密，服务器只保存密文，我看不到具体的网址和标题。</p>
-  <p>目前不申请 Gmail、Google Drive、日历、通讯录、Microsoft 邮件或 Yandex 邮件的权限。以后如果某个服务确实需要，会在授权页单独申请、单独说明用途，并先更新这份政策。邮件内容和通讯录属于敏感个人信息，真要用到时我会单独征得你的同意。</p>
+  <h3 id="extra-scopes">2.3 收藏夹同步</h3>
+  <p>部分服务可以把浏览器本地的收藏夹同步到账号，用于多设备保持一致。同步内容只包括网址、标题、所在文件夹和修改时间；不读取浏览历史、密码、Cookie、表单和下载记录。这些收藏夹来自浏览器本机，不是从 Google、Microsoft 或 Yandex 账号里读取的。</p>
+  <p>只有你打开同步开关后才会进行。关闭后不再上传，服务器上的同步数据在 30 天内删除；也可以在服务里清空，或发邮件要求删除。</p>
+  <p>目前不申请 Gmail、Google Drive、日历、通讯录、Microsoft 邮件或 Yandex 邮件的权限。</p>
 
   <h3>2.4 设备与日志信息</h3>
   <p>访问本站时，服务器会记录 IP 地址、浏览器类型和版本、操作系统、访问时间、请求路径和错误信息。这些用来排查故障、防滥用。日志保留 30 天。</p>
@@ -209,28 +194,18 @@ footer.site a:hover{color:var(--link)}
 
   <h3>Google</h3>
   <p>申请的权限是 <code>openid</code>、<code>email</code>、<code>profile</code>，只用来识别账号、显示昵称和头像。资料保存到账号注销，或你撤销授权为止。撤销地址：<a href="https://myaccount.google.com/permissions" rel="noopener">Google 账号的第三方授权管理页</a>。</p>
-  <p>收藏夹同步不经过 Google 接口，只读取浏览器本机保存的书签。</p>
   <div class="note">
-    <p>LegspCpd Apps 对从 Google API 获取的信息的使用和转移，将遵守 Google API 服务用户数据政策，包括有限使用要求。</p>
-    <p>具体来说：</p>
-    <ul>
-      <li>只用来向用户提供或改进面向用户的功能；</li>
-      <li>不用于广告，包括再营销；</li>
-      <li>不转让给第三方，除非为提供功能所必需、遵守法律，或得到用户明确同意；</li>
-      <li>不会有人工读取，除非用户明确同意、出于安全调查、法律要求，或者数据已经聚合、匿名化；</li>
-      <li>不用于训练通用的 AI 或机器学习模型；</li>
-      <li>不用于生成未经当事人同意的私密图像。</li>
-    </ul>
+    <p>LegspCpd Apps 对从 Google API 获取的信息的使用和转移，将遵守 Google API 服务用户数据政策，包括有限使用要求。这些信息只用来提供和改进你使用的功能，不用于广告，不转让给第三方，不用于训练通用模型。</p>
   </div>
 
   <h3>Microsoft</h3>
-  <p>申请的权限是 <code>openid</code>、<code>profile</code>、<code>email</code>、<code>User.Read</code>。用途只有识别账号、读取邮箱和姓名、显示头像。基础登录不读取邮件、日历、通讯录或 OneDrive 文件。收藏夹同步不经过 Microsoft Graph，只读取浏览器本机保存的书签。资料保存到账号注销或你撤销授权为止。撤销地址：<a href="https://account.live.com/consent/Manage" rel="noopener">Microsoft 账号的应用和网站管理页</a>。</p>
+  <p>申请的权限是 <code>openid</code>、<code>profile</code>、<code>email</code>、<code>User.Read</code>。用途只有识别账号、读取邮箱和姓名、显示头像。基础登录不读取邮件、日历、通讯录或 OneDrive 文件。资料保存到账号注销或你撤销授权为止。撤销地址：<a href="https://account.live.com/consent/Manage" rel="noopener">Microsoft 账号的应用和网站管理页</a>。</p>
 
   <h3>Yandex</h3>
-  <p>申请的权限是 <code>login:email</code>、<code>login:info</code>。用途只有识别账号、读取邮箱、姓名和头像。基础登录不读取邮件、云盘或其他 Yandex 服务里的数据。收藏夹同步不经过 Yandex 接口，只读取浏览器本机保存的书签。资料保存到账号注销或你撤销授权为止。撤销地址：<a href="https://id.yandex.com/security/apps" rel="noopener">Yandex ID 的第三方应用页</a>。</p>
+  <p>申请的权限是 <code>login:email</code>、<code>login:info</code>。用途只有识别账号、读取邮箱、姓名和头像。基础登录不读取邮件、云盘或其他 Yandex 服务里的数据。资料保存到账号注销或你撤销授权为止。撤销地址：<a href="https://id.yandex.com/security/apps" rel="noopener">Yandex ID 的第三方应用页</a>。</p>
 
   <h3>三个平台之间</h3>
-  <p>Google、Microsoft、Yandex 的数据各自独立处理，不互相合并，不交叉使用，不用于用户画像。同步的收藏夹也不会和三个平台的登录资料合并。</p>
+  <p>Google、Microsoft、Yandex 的数据各自独立处理，不互相合并，不交叉使用，不用于用户画像。</p>
 
   <h2 id="cookies">12. Cookie 与数据分析</h2>
   <p>为了保证服务稳定运行、了解访问情况，本站使用的第三方服务平台可能会收集和分析部分访问数据（IP、设备信息、访问时间、页面请求），由对应平台按自己的隐私政策处理。这些统计默认不加载。</p>

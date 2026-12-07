@@ -116,25 +116,10 @@ footer.site a:hover{color:var(--link)}
   </div>
   <p>Basic sign-in uses only the items above. It does not read your mail, cloud drive files, calendar, contacts or browser bookmarks.</p>
 
-  <h3 id="extra-scopes">2.3 Bookmark sync (lc-chromium)</h3>
-  <p>The browser I develop, lc-chromium, can sync your bookmarks to your account. These bookmarks are stored locally by the browser, not in your Google, Microsoft or Yandex account. The sync does not go through those providers' APIs; sign-in is used only to confirm the account.</p>
-  <div class="table-wrap">
-  <table>
-    <thead>
-      <tr><th>Item</th><th>Detail</th></tr>
-    </thead>
-    <tbody>
-      <tr><td>What is synced</td><td>Bookmark URL, title, folder, created or modified time, and a device identifier</td></tr>
-      <tr><td>What is not read</td><td>Browsing history, passwords, cookies, form data, downloads, extension data</td></tr>
-      <tr><td>When</td><td>Only after you enable sync and confirm. Turning it off stops uploads</td></tr>
-      <tr><td>Where</td><td>My servers, isolated per account. See section 6</td></tr>
-      <tr><td>Retention</td><td>While the account exists; after deleting bookmarks or turning off sync, the corresponding server data is deleted within 30 days</td></tr>
-      <tr><td>Deletion</td><td>Delete in the browser and sync once, clear sync data in account settings, or email a request</td></tr>
-    </tbody>
-  </table>
-  </div>
-  <p>Bookmarks can reveal your interests. They are synced only with your consent, not used for advertising or profiling, not provided to third parties, and not used to train general AI models. With end-to-end encryption enabled, the server stores only ciphertext and I cannot see URLs or titles.</p>
-  <p>No Gmail, Google Drive, Calendar, Contacts, Microsoft Mail or Yandex Mail permissions are requested. If a future service genuinely needs them, the permission will be requested separately with its purpose, and this policy will be updated first. Mail content and contacts are sensitive personal information; if that changes, I will ask for your separate consent.</p>
+  <h3 id="extra-scopes">2.3 Bookmark sync</h3>
+  <p>Some services can sync bookmarks stored locally by the browser to your account, so devices stay consistent. Only URLs, titles, folders and modified times are synced; browsing history, passwords, cookies, form data and downloads are not read. These bookmarks come from the browser itself, not from your Google, Microsoft or Yandex account.</p>
+  <p>Sync happens only after you turn it on. Turning it off stops uploads, and the synced data on the server is deleted within 30 days. You can also clear it in the service or by email request.</p>
+  <p>No Gmail, Google Drive, Calendar, Contacts, Microsoft Mail or Yandex Mail permissions are requested.</p>
 
   <h3>2.4 Device and log data</h3>
   <p>When you visit, the server records IP address, browser type and version, operating system, access time, request path and error messages. This is used to diagnose faults and prevent abuse. Logs are kept for 30 days.</p>
@@ -209,28 +194,18 @@ footer.site a:hover{color:var(--link)}
 
   <h3>Google</h3>
   <p>Scopes are <code>openid</code>, <code>email</code> and <code>profile</code>. They are used only to identify the account and show your name and avatar. Data is kept until the account is closed or you revoke access. Revoke at <a href="https://myaccount.google.com/permissions" rel="noopener">Google's third-party access page</a>.</p>
-  <p>Bookmark sync does not go through Google APIs; it only reads bookmarks stored locally by the browser.</p>
   <div class="note">
-    <p>LegspCpd Apps' use and transfer to any other app of information received from Google APIs will adhere to the Google API Services User Data Policy, including the Limited Use requirements.</p>
-    <p>In practice:</p>
-    <ul>
-      <li>used only to provide or improve user-facing features;</li>
-      <li>not used for advertising, including retargeting;</li>
-      <li>not transferred to third parties except when necessary to provide a feature, to comply with law, or with the user's explicit consent;</li>
-      <li>not read by humans except with explicit consent, for security investigations, when required by law, or when aggregated and anonymised;</li>
-      <li>not used to train general AI or machine learning models;</li>
-      <li>not used to generate private images of a person without their consent.</li>
-    </ul>
+    <p>LegspCpd Apps' use and transfer to any other app of information received from Google APIs will adhere to the Google API Services User Data Policy, including the Limited Use requirements. The information is used only to provide and improve the features you use, not for advertising, not transferred to third parties, and not used to train general models.</p>
   </div>
 
   <h3>Microsoft</h3>
-  <p>Scopes are <code>openid</code>, <code>profile</code>, <code>email</code> and <code>User.Read</code>. They are used only to identify the account, read email address and name, and show the avatar. Basic sign-in does not read mail, calendar, contacts or OneDrive files. Bookmark sync does not go through Microsoft Graph; it only reads bookmarks stored locally by the browser. Data is kept until the account is closed or you revoke access. Revoke at <a href="https://account.live.com/consent/Manage" rel="noopener">Microsoft's apps and services page</a>.</p>
+  <p>Scopes are <code>openid</code>, <code>profile</code>, <code>email</code> and <code>User.Read</code>. They are used only to identify the account, read email address and name, and show the avatar. Basic sign-in does not read mail, calendar, contacts or OneDrive files. Data is kept until the account is closed or you revoke access. Revoke at <a href="https://account.live.com/consent/Manage" rel="noopener">Microsoft's apps and services page</a>.</p>
 
   <h3>Yandex</h3>
-  <p>Scopes are <code>login:email</code> and <code>login:info</code>. They are used only to identify the account and read email address, name and avatar. Basic sign-in does not read mail, cloud drive or other Yandex data. Bookmark sync does not go through Yandex APIs; it only reads bookmarks stored locally by the browser. Data is kept until the account is closed or you revoke access. Revoke at <a href="https://id.yandex.com/security/apps" rel="noopener">Yandex ID's third-party apps page</a>.</p>
+  <p>Scopes are <code>login:email</code> and <code>login:info</code>. They are used only to identify the account and read email address, name and avatar. Basic sign-in does not read mail, cloud drive or other Yandex data. Data is kept until the account is closed or you revoke access. Revoke at <a href="https://id.yandex.com/security/apps" rel="noopener">Yandex ID's third-party apps page</a>.</p>
 
   <h3>Between providers</h3>
-  <p>Google, Microsoft and Yandex data are processed separately. They are not merged, not cross-used and not used for profiling. Synced bookmarks are not merged with sign-in data from the three providers.</p>
+  <p>Google, Microsoft and Yandex data are processed separately. They are not merged, not cross-used and not used for profiling.</p>
 
   <h2 id="cookies">12. Cookies and analytics</h2>
   <p>To keep the services running and understand traffic, third-party platforms used by this site may collect and analyse some visit data (IP, device information, access time, page requests) under their own privacy policies. Analytics is not loaded by default.</p>

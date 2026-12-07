@@ -89,33 +89,15 @@ footer.site a:hover{color:var(--link)}
   <p>LegspCpd Apps is run by me as an individual at <span class="mono">apps.legspcpd.top</span>. It is the entry point for some web tools and services I run myself. What is offered is described on each service's page.</p>
 
   <h2>Third-party sign-in</h2>
-  <p>Only some services support signing in with Google, Microsoft or Yandex. Other services use email registration, or need no sign-in at all.</p>
-  <p>When you sign in with a third-party account, I only read the basic profile below, to identify your account and show your name and avatar.</p>
-  <div class="table-wrap">
-  <table>
-    <thead>
-      <tr><th>Provider</th><th>Scopes</th><th>Data received</th><th>Purpose</th></tr>
-    </thead>
-    <tbody>
-      <tr><td>Google</td><td><code>openid</code> <code>email</code> <code>profile</code></td><td>Account ID, email, name, avatar</td><td>Identify the account, show name and avatar</td></tr>
-      <tr><td>Microsoft</td><td><code>openid</code> <code>profile</code> <code>email</code> <code>User.Read</code></td><td>Account ID, email, name, avatar</td><td>Identify the account, show name and avatar</td></tr>
-      <tr><td>Yandex</td><td><code>login:email</code> <code>login:info</code></td><td>Account ID, email, name, avatar</td><td>Identify the account, show name and avatar</td></tr>
-    </tbody>
-  </table>
-  </div>
-  <p>Sign-in reads only basic profile data, used to identify the account and show your name and avatar. It does not read mail, cloud drive, calendar, contacts or other data.</p>
+  <p>Some services support third-party sign-in. Others use email registration, or need no sign-in at all.</p>
+  <p>Sign-in reads only an account ID, email address, name and avatar, used to identify your account and show your name and avatar. It does not read mail, cloud drive, calendar, contacts or other data.</p>
   <p>If you turn on sync in a service, bookmarks stored locally by the browser are synced to your account so devices stay consistent. Browsing history, passwords and form data are not synced. See the <a href="/en/privacy/#extra-scopes">Privacy Policy</a>.</p>
-  <p>To revoke access, use the provider's own page:</p>
-  <ul>
-    <li>Google: <a href="https://myaccount.google.com/permissions" rel="noopener">third-party access page</a></li>
-    <li>Microsoft: <a href="https://account.live.com/consent/Manage" rel="noopener">apps and services page</a></li>
-    <li>Yandex: <a href="https://id.yandex.com/security/apps" rel="noopener">third-party apps page</a></li>
-  </ul>
+  <p>To revoke access, open the account settings of the provider you used and remove the app.</p>
 
   <h2>How data is used</h2>
   <ul>
     <li>I do not sell user data and do not use it for advertising.</li>
-    <li>Google: LegspCpd Apps' use and transfer to any other app of information received from Google APIs will adhere to the Google API Services User Data Policy, including the Limited Use requirements.</li>
+    <li>Information received through third-party interfaces is used only to provide and improve the features you use, not for advertising, and is not transferred to third parties.</li>
     <li>I do not use any platform's API to create, distribute or process private images of a person without their consent, including AI-generated content.</li>
   </ul>
   <p>Details on what is collected, how long it is kept and how to delete it are in the <a href="/en/privacy/">Privacy Policy</a>.</p>
@@ -125,7 +107,7 @@ footer.site a:hover{color:var(--link)}
   <p>Refunds and payment problems are covered in <a href="/en/terms/#payment">section 5 of the Terms of Service</a>.</p>
 
   <h2 id="policies">Policies and rules</h2>
-  <p>These are the laws and platform policies I follow. Names link to the official pages.</p>
+  <p>These are the laws I follow. Names link to the official pages.</p>
 
   <h3>Laws of mainland China</h3>
   <ul>
@@ -137,20 +119,6 @@ footer.site a:hover{color:var(--link)}
     <li><a href="https://www.gov.cn/gongbao/content/2021/content_5602020.htm" rel="noopener">Measures for the Supervision of Online Transactions</a>: information disclosure and personal information protection for online traders.</li>
     <li><a href="https://www.cac.gov.cn/2023-10/24/c_1699806932316206.htm" rel="noopener">Regulations on the Protection of Minors in Cyberspace</a>: protection requirements for minors, related to registration and paid features.</li>
     <li><a href="https://www.cac.gov.cn/2024-03/22/c_1712776611775634.htm" rel="noopener">Provisions on Promoting and Regulating Cross-Border Data Flows</a>: rules on data leaving mainland China. My servers and data are outside mainland China; these provisions are referenced for that.</li>
-  </ul>
-
-  <h3>Platform policies</h3>
-  <ul>
-    <li><a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>: how data received from Google APIs may be used, including Limited Use. Followed here.</li>
-    <li><a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>: how Google itself handles data.</li>
-    <li><a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google Analytics opt-out add-on</a>: a browser add-on if you do not want Google Analytics to measure you.</li>
-    <li><a href="https://privacy.microsoft.com/privacystatement" rel="noopener">Microsoft Privacy Statement</a>: how Microsoft itself handles data.</li>
-    <li><a href="https://www.microsoft.com/servicesagreement" rel="noopener">Microsoft Services Agreement</a>: terms for Microsoft accounts and services.</li>
-    <li><a href="https://clarity.microsoft.com/terms" rel="noopener">Microsoft Clarity Terms</a>: terms for the Clarity analytics tool.</li>
-    <li><a href="https://yandex.com/legal/confidential/" rel="noopener">Yandex Privacy Policy</a>: how Yandex itself handles data.</li>
-    <li><a href="https://yandex.com/legal/rules/" rel="noopener">Yandex User Agreement</a>: terms for using Yandex services.</li>
-    <li><a href="https://yandex.com/legal/metrica_termsofuse/" rel="noopener">Yandex Metrica Terms of Use</a>: terms for the Metrica analytics tool.</li>
-    <li><a href="https://www.facebook.com/privacy/policy/" rel="noopener">Meta Privacy Policy</a>: how Meta itself handles data.</li>
   </ul>
 
   <h2>Contact</h2>
@@ -171,7 +139,7 @@ footer.site a:hover{color:var(--link)}
 </div>
 
 <div class="cookie-bar" id="cookie-bar" hidden>
-  <p>This site loads only strictly necessary local storage by default. Analytics and session replay start only if you allow anonymous statistics.</p>
+  <p>This site loads only strictly necessary local storage by default. Analytics starts only if you allow anonymous statistics.</p>
   <div class="cookie-actions">
     <button type="button" data-consent="necessary">Necessary only</button>
     <button type="button" class="primary" data-consent="analytics">Allow anonymous statistics</button>

@@ -86,7 +86,7 @@ footer.site a:hover{color:var(--link)}
   <p class="small muted">生效日期：2026-12-07</p>
 
   <p class="lead">这份政策管的是 <span class="mono">apps.legspcpd.top</span> 和它下面的所有服务。简单说：我只收集提供服务必需的信息，不出售，不做广告投放，你可以随时查、改、删或者注销。</p>
-  <p class="lead">我在页面上用了几种访问统计工具（Google Analytics、Microsoft Clarity、Yandex Metrica、Meta Pixel、Umami、Cloudflare Web Analytics）。它们默认不加载，你在页面底部选“允许匿名统计”之后才会启用。</p>
+  <p class="lead">我在页面上放了一两个访问统计工具。它们默认不加载，你在页面底部选“允许匿名统计”之后才会启用。</p>
 
   <h2>1. 谁在处理你的信息</h2>
   <ul>
@@ -102,24 +102,12 @@ footer.site a:hover{color:var(--link)}
   <p>用邮箱注册时，我保存你的邮箱、昵称，以及密码的加密摘要。密码本身不保存，我也看不到。如果你只用第三方账号登录，可能没有密码。</p>
 
   <h3>2.2 第三方登录拿到的东西</h3>
-  <div class="table-wrap">
-  <table>
-    <thead>
-      <tr><th>平台</th><th>权限</th><th>拿到的资料</th><th>做什么用</th></tr>
-    </thead>
-    <tbody>
-      <tr><td>Google</td><td><code>openid</code> <code>email</code> <code>profile</code></td><td>账号 ID、邮箱、姓名、头像</td><td>识别账号，显示昵称和头像</td></tr>
-      <tr><td>Microsoft</td><td><code>openid</code> <code>profile</code> <code>email</code> <code>User.Read</code></td><td>账号 ID、邮箱、姓名、头像</td><td>识别账号，显示昵称和头像</td></tr>
-      <tr><td>Yandex</td><td><code>login:email</code> <code>login:info</code></td><td>账号 ID、邮箱、姓名、头像</td><td>识别账号，显示昵称和头像</td></tr>
-    </tbody>
-  </table>
-  </div>
-  <p>基础登录只拿上面这几项，不读取你的邮件、网盘文件、日历、通讯录或浏览器收藏夹。</p>
+  <p>用第三方账号登录时，只获取账号标识、邮箱、姓名和头像，用来识别账号、显示昵称和头像。基础登录不读取邮件、网盘、日历、通讯录等其他数据。</p>
 
   <h3 id="extra-scopes">2.3 收藏夹同步</h3>
-  <p>部分服务可以把浏览器本地的收藏夹同步到账号，用于多设备保持一致。同步内容只包括网址、标题、所在文件夹和修改时间；不读取浏览历史、密码、Cookie、表单和下载记录。这些收藏夹来自浏览器本机，不是从 Google、Microsoft 或 Yandex 账号里读取的。</p>
+  <p>部分服务可以把浏览器本地的收藏夹同步到账号，用于多设备保持一致。同步内容只包括网址、标题、所在文件夹和修改时间；不读取浏览历史、密码、Cookie、表单和下载记录。这些收藏夹来自浏览器本机，不是从第三方账号里读取的。</p>
   <p>只有你打开同步开关后才会进行。关闭后不再上传，服务器上的同步数据在 30 天内删除；也可以在服务里清空，或发邮件要求删除。</p>
-  <p>目前不申请 Gmail、Google Drive、日历、通讯录、Microsoft 邮件或 Yandex 邮件的权限。</p>
+  <p>目前不申请邮件、网盘、日历或通讯录的权限。</p>
 
   <h3>2.4 设备与日志信息</h3>
   <p>访问本站时，服务器会记录 IP 地址、浏览器类型和版本、操作系统、访问时间、请求路径和错误信息。这些用来排查故障、防滥用。日志保留 30 天。</p>
@@ -190,22 +178,10 @@ footer.site a:hover{color:var(--link)}
   <h2>10. 数据泄露时怎么告知</h2>
   <p>如果发生泄露，我会在确认后尽快告诉受影响的用户：泄露了什么、可能有什么影响、我做了什么、你可以做什么。按规定需要向主管部门报告的，会同时报告。</p>
 
-  <h2>11. 第三方登录专项说明</h2>
-
-  <h3>Google</h3>
-  <p>申请的权限是 <code>openid</code>、<code>email</code>、<code>profile</code>，只用来识别账号、显示昵称和头像。资料保存到账号注销，或你撤销授权为止。撤销地址：<a href="https://myaccount.google.com/permissions" rel="noopener">Google 账号的第三方授权管理页</a>。</p>
-  <div class="note">
-    <p>LegspCpd Apps 对从 Google API 获取的信息的使用和转移，将遵守 Google API 服务用户数据政策，包括有限使用要求。这些信息只用来提供和改进你使用的功能，不用于广告，不转让给第三方，不用于训练通用模型。</p>
-  </div>
-
-  <h3>Microsoft</h3>
-  <p>申请的权限是 <code>openid</code>、<code>profile</code>、<code>email</code>、<code>User.Read</code>。用途只有识别账号、读取邮箱和姓名、显示头像。基础登录不读取邮件、日历、通讯录或 OneDrive 文件。资料保存到账号注销或你撤销授权为止。撤销地址：<a href="https://account.live.com/consent/Manage" rel="noopener">Microsoft 账号的应用和网站管理页</a>。</p>
-
-  <h3>Yandex</h3>
-  <p>申请的权限是 <code>login:email</code>、<code>login:info</code>。用途只有识别账号、读取邮箱、姓名和头像。基础登录不读取邮件、云盘或其他 Yandex 服务里的数据。资料保存到账号注销或你撤销授权为止。撤销地址：<a href="https://id.yandex.com/security/apps" rel="noopener">Yandex ID 的第三方应用页</a>。</p>
-
-  <h3>三个平台之间</h3>
-  <p>Google、Microsoft、Yandex 的数据各自独立处理，不互相合并，不交叉使用，不用于用户画像。</p>
+  <h2>11. 第三方账号登录</h2>
+  <p>用第三方账号登录时，我只获取账号标识、邮箱、姓名和头像。账号标识用来把你的账号和登录方式对应起来，邮箱用来联系你，姓名和头像只用来显示昵称。</p>
+  <p>这些资料保存到账号注销或你撤销授权为止。撤销授权在登录时用的那个平台的账号设置里操作。撤销后，本站不会再获取新的资料。</p>
+  <p>不同第三方账号的数据各自独立处理，不互相合并，不交叉使用，不用于用户画像。</p>
 
   <h2 id="cookies">12. Cookie 与数据分析</h2>
   <p>为了保证服务稳定运行、了解访问情况，本站使用的第三方服务平台可能会收集和分析部分访问数据（IP、设备信息、访问时间、页面请求），由对应平台按自己的隐私政策处理。这些统计默认不加载。</p>
@@ -218,8 +194,8 @@ footer.site a:hover{color:var(--link)}
     <tbody>
       <tr><td>严格必要</td><td>登录状态、安全校验、Cookie 偏好本身</td><td>开启。关掉就没法正常使用</td></tr>
       <tr><td>功能</td><td>语言、主题偏好（如果该服务提供）</td><td>开启。只记你的选择</td></tr>
-      <tr><td>统计</td><td>Google Analytics、Umami、Cloudflare Web Analytics</td><td>关闭。你点“允许匿名统计”后才启用</td></tr>
-      <tr><td>广告与定向</td><td>Meta Pixel，只用来了解访问来源</td><td>关闭。你点“允许匿名统计”后才启用</td></tr>
+      <tr><td>统计</td><td>Google Analytics、Umami</td><td>关闭。你点“允许匿名统计”后才启用</td></tr>
+      <tr><td>广告与定向</td><td>本站没有广告投放，不使用这类 Cookie</td><td>不适用</td></tr>
     </tbody>
   </table>
   </div>
@@ -239,56 +215,22 @@ footer.site a:hover{color:var(--link)}
         <td>在 Cookie 偏好里选“仅必要”，或装 <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">GA 退出插件</a></td>
       </tr>
       <tr>
-        <td>Microsoft Clarity</td>
-        <td>看页面上的点击、滚动和会话回放，用来找问题</td>
-        <td>页面交互、点击、滚动、设备信息；输入框内容被遮盖</td>
-        <td>13 个月</td>
-        <td>在 Cookie 偏好里选“仅必要”</td>
-      </tr>
-      <tr>
-        <td>Yandex Metrica（含 Webvisor）</td>
-        <td>访问统计和会话回放</td>
-        <td>页面、来源、设备信息、页面交互；输入框内容被遮盖</td>
-        <td>按账户里的保留设置</td>
-        <td>在 Cookie 偏好里选“仅必要”</td>
-      </tr>
-      <tr>
-        <td>Meta Pixel</td>
-        <td>了解访问来源，向 Meta 发送页面访问事件</td>
-        <td>页面访问事件、浏览器和设备信息、Cookie 标识</td>
-        <td>由 Meta 按其政策决定</td>
-        <td>在 Cookie 偏好里选“仅必要”</td>
-      </tr>
-      <tr>
         <td>Umami（自建）</td>
         <td>匿名访问统计</td>
         <td>页面、来源、设备类型；不使用 Cookie，不记录个人身份</td>
         <td>按服务器上的设置</td>
         <td>在 Cookie 偏好里选“仅必要”</td>
       </tr>
-      <tr>
-        <td>Cloudflare Web Analytics</td>
-        <td>匿名访问统计</td>
-        <td>页面、来源、设备类型；不使用 Cookie</td>
-        <td>按该服务的设置</td>
-        <td>在 Cookie 偏好里选“仅必要”</td>
-      </tr>
     </tbody>
   </table>
   </div>
-  <p class="small muted">具体期限以对应工具后台的设置为准。各工具的条款和隐私说明，链接在首页的<a href="/#policies">政策与规则</a>里。</p>
-
-  <h3>会话回放</h3>
-  <p>Microsoft Clarity 和 Yandex Metrica 的 Webvisor 会记录你在页面上的操作（点击、滚动、鼠标移动），用来发现排版和交互问题。输入框里的内容会被遮盖，不会记录你填的密码、邮箱或其他文字。这两个功能默认关闭，只有你允许匿名统计之后才启用。</p>
-
-  <h3>Meta Pixel</h3>
-  <p>Meta Pixel 会把页面访问事件发给 Meta，用来了解访问来源。它默认关闭。</p>
+  <p class="small muted">具体期限以对应工具后台的设置为准。</p>
 
   <h3>不会发生的事</h3>
   <ul>
-    <li>不会把通过 Google、Microsoft、Yandex 授权拿到的邮箱、姓名、账号 ID、收藏夹内容发送给任何分析工具。</li>
+    <li>不会把登录时拿到的邮箱、姓名、账号标识，或者同步的收藏夹内容，发送给任何统计工具。</li>
     <li>同步的收藏夹不用于广告，也不用于训练通用的 AI 模型。</li>
-    <li>登录页、账号设置页、支付页不加载 Meta Pixel，也不加载会话回放。</li>
+    <li>登录页、账号设置页、支付页不加载统计脚本。</li>
     <li>不会把统计数据和你的账号关联起来。</li>
   </ul>
 
@@ -313,7 +255,7 @@ footer.site a:hover{color:var(--link)}
 
   <h2>14. Cookie 偏好控制</h2>
   <p>页面底部有一条提示，两个按钮：“仅必要”和“允许匿名统计”。选择只存在你的浏览器里，180 天后会重新询问。页脚的“Cookie 偏好”随时可以重新打开。</p>
-  <p>选“仅必要”时，统计、会话回放和 Meta Pixel 都不会加载。选“允许匿名统计”只表示你允许这类统计，不涉及登录和账号数据。</p>
+  <p>选“仅必要”时，统计工具不会加载。选“允许匿名统计”只表示你允许这类统计，不涉及登录和账号数据。</p>
   <div class="note">
     <p>你现在就可以在这里改：</p>
     <div class="cookie-actions">
@@ -346,7 +288,7 @@ footer.site a:hover{color:var(--link)}
 </div>
 
 <div class="cookie-bar" id="cookie-bar" hidden>
-  <p>本站默认只加载必要的本地存储。你允许匿名统计之后，才会启用访问统计和会话回放。</p>
+  <p>本站默认只加载必要的本地存储。你允许匿名统计之后，才会启用访问统计。</p>
   <div class="cookie-actions">
     <button type="button" data-consent="necessary">仅必要</button>
     <button type="button" class="primary" data-consent="analytics">允许匿名统计</button>

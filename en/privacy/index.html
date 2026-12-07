@@ -86,7 +86,7 @@ footer.site a:hover{color:var(--link)}
   <p class="small muted">Effective date: 2026-12-07</p>
 
   <p class="lead">This policy covers <span class="mono">apps.legspcpd.top</span> and every service under it. In short: I collect only what is needed to run the services, I do not sell it, I do not use it for advertising, and you can inspect, correct or delete it, or close your account, at any time.</p>
-  <p class="lead">The site uses a few analytics tools (Google Analytics, Microsoft Clarity, Yandex Metrica, Meta Pixel, Umami and Cloudflare Web Analytics). None of them load by default. They start only after you choose “Allow anonymous statistics” at the bottom of the page.</p>
+  <p class="lead">The site uses one or two analytics tools. They do not load by default and start only after you choose “Allow anonymous statistics” at the bottom of the page.</p>
 
   <h2>1. Who processes your information</h2>
   <ul>
@@ -102,24 +102,12 @@ footer.site a:hover{color:var(--link)}
   <p>If you register with email, I store your email address, display name and a cryptographic hash of your password. The password itself is not stored and I cannot see it. Accounts created only through a third-party provider may have no password.</p>
 
   <h3>2.2 Data from third-party sign-in</h3>
-  <div class="table-wrap">
-  <table>
-    <thead>
-      <tr><th>Provider</th><th>Scopes</th><th>Data received</th><th>Purpose</th></tr>
-    </thead>
-    <tbody>
-      <tr><td>Google</td><td><code>openid</code> <code>email</code> <code>profile</code></td><td>Account ID, email, name, avatar</td><td>Identify the account, show name and avatar</td></tr>
-      <tr><td>Microsoft</td><td><code>openid</code> <code>profile</code> <code>email</code> <code>User.Read</code></td><td>Account ID, email, name, avatar</td><td>Identify the account, show name and avatar</td></tr>
-      <tr><td>Yandex</td><td><code>login:email</code> <code>login:info</code></td><td>Account ID, email, name, avatar</td><td>Identify the account, show name and avatar</td></tr>
-    </tbody>
-  </table>
-  </div>
-  <p>Basic sign-in uses only the items above. It does not read your mail, cloud drive files, calendar, contacts or browser bookmarks.</p>
+  <p>Third-party sign-in receives only an account ID, email address, name and avatar, used to identify the account and show your name and avatar. Basic sign-in does not read mail, cloud drive, calendar, contacts or other data.</p>
 
   <h3 id="extra-scopes">2.3 Bookmark sync</h3>
-  <p>Some services can sync bookmarks stored locally by the browser to your account, so devices stay consistent. Only URLs, titles, folders and modified times are synced; browsing history, passwords, cookies, form data and downloads are not read. These bookmarks come from the browser itself, not from your Google, Microsoft or Yandex account.</p>
+  <p>Some services can sync bookmarks stored locally by the browser to your account, so devices stay consistent. Only URLs, titles, folders and modified times are synced; browsing history, passwords, cookies, form data and downloads are not read. These bookmarks come from the browser itself, not from a third-party account.</p>
   <p>Sync happens only after you turn it on. Turning it off stops uploads, and the synced data on the server is deleted within 30 days. You can also clear it in the service or by email request.</p>
-  <p>No Gmail, Google Drive, Calendar, Contacts, Microsoft Mail or Yandex Mail permissions are requested.</p>
+  <p>No mail, cloud drive, calendar or contacts permissions are requested.</p>
 
   <h3>2.4 Device and log data</h3>
   <p>When you visit, the server records IP address, browser type and version, operating system, access time, request path and error messages. This is used to diagnose faults and prevent abuse. Logs are kept for 30 days.</p>
@@ -190,22 +178,10 @@ footer.site a:hover{color:var(--link)}
   <h2>10. If data is breached</h2>
   <p>If a breach occurs, I will tell affected users as soon as it is confirmed: what was exposed, possible impact, what I did, and what you can do. Where the law requires reporting to authorities, I will report as well.</p>
 
-  <h2>11. Third-party sign-in details</h2>
-
-  <h3>Google</h3>
-  <p>Scopes are <code>openid</code>, <code>email</code> and <code>profile</code>. They are used only to identify the account and show your name and avatar. Data is kept until the account is closed or you revoke access. Revoke at <a href="https://myaccount.google.com/permissions" rel="noopener">Google's third-party access page</a>.</p>
-  <div class="note">
-    <p>LegspCpd Apps' use and transfer to any other app of information received from Google APIs will adhere to the Google API Services User Data Policy, including the Limited Use requirements. The information is used only to provide and improve the features you use, not for advertising, not transferred to third parties, and not used to train general models.</p>
-  </div>
-
-  <h3>Microsoft</h3>
-  <p>Scopes are <code>openid</code>, <code>profile</code>, <code>email</code> and <code>User.Read</code>. They are used only to identify the account, read email address and name, and show the avatar. Basic sign-in does not read mail, calendar, contacts or OneDrive files. Data is kept until the account is closed or you revoke access. Revoke at <a href="https://account.live.com/consent/Manage" rel="noopener">Microsoft's apps and services page</a>.</p>
-
-  <h3>Yandex</h3>
-  <p>Scopes are <code>login:email</code> and <code>login:info</code>. They are used only to identify the account and read email address, name and avatar. Basic sign-in does not read mail, cloud drive or other Yandex data. Data is kept until the account is closed or you revoke access. Revoke at <a href="https://id.yandex.com/security/apps" rel="noopener">Yandex ID's third-party apps page</a>.</p>
-
-  <h3>Between providers</h3>
-  <p>Google, Microsoft and Yandex data are processed separately. They are not merged, not cross-used and not used for profiling.</p>
+  <h2>11. Third-party sign-in</h2>
+  <p>Third-party sign-in provides only an account ID, email address, name and avatar. The account ID links your account to the sign-in method, the email address is used to contact you, and the name and avatar are used only to display your nickname.</p>
+  <p>This data is kept until the account is closed or you revoke access. Revoke it in the account settings of the provider you used to sign in. After that, no new data is fetched.</p>
+  <p>Data from different third-party accounts is processed separately, not merged, not cross-used and not used for profiling.</p>
 
   <h2 id="cookies">12. Cookies and analytics</h2>
   <p>To keep the services running and understand traffic, third-party platforms used by this site may collect and analyse some visit data (IP, device information, access time, page requests) under their own privacy policies. Analytics is not loaded by default.</p>
@@ -218,8 +194,8 @@ footer.site a:hover{color:var(--link)}
     <tbody>
       <tr><td>Strictly necessary</td><td>Sign-in state, security checks, the cookie preference itself</td><td>On. The site does not work well without them</td></tr>
       <tr><td>Functionality</td><td>Language and theme preferences, where a service offers them</td><td>On. Only remember your choices</td></tr>
-      <tr><td>Statistics</td><td>Google Analytics, Umami, Cloudflare Web Analytics</td><td>Off until you allow anonymous statistics</td></tr>
-      <tr><td>Advertising and targeting</td><td>Meta Pixel, used only to understand traffic sources</td><td>Off until you allow anonymous statistics</td></tr>
+      <tr><td>Statistics</td><td>Google Analytics, Umami</td><td>Off until you allow anonymous statistics</td></tr>
+      <tr><td>Advertising and targeting</td><td>No advertising is run here, so no such cookies are used</td><td>Not applicable</td></tr>
     </tbody>
   </table>
   </div>
@@ -239,56 +215,22 @@ footer.site a:hover{color:var(--link)}
         <td>Choose “Necessary only”, or install the <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">GA opt-out add-on</a></td>
       </tr>
       <tr>
-        <td>Microsoft Clarity</td>
-        <td>Clicks, scrolling and session replay to find problems</td>
-        <td>Page interactions, clicks, scrolling, device information; form input is masked</td>
-        <td>13 months</td>
-        <td>Choose “Necessary only”</td>
-      </tr>
-      <tr>
-        <td>Yandex Metrica (with Webvisor)</td>
-        <td>Traffic statistics and session replay</td>
-        <td>Pages, referrer, device information, page interactions; form input is masked</td>
-        <td>Per account retention setting</td>
-        <td>Choose “Necessary only”</td>
-      </tr>
-      <tr>
-        <td>Meta Pixel</td>
-        <td>Understand traffic sources; sends page view events to Meta</td>
-        <td>Page view events, browser and device information, cookie identifier</td>
-        <td>Determined by Meta under its policy</td>
-        <td>Choose “Necessary only”</td>
-      </tr>
-      <tr>
         <td>Umami (self-hosted)</td>
         <td>Anonymous traffic statistics</td>
         <td>Pages, referrer, device type; no cookies, no personal identity</td>
         <td>Per server setting</td>
         <td>Choose “Necessary only”</td>
       </tr>
-      <tr>
-        <td>Cloudflare Web Analytics</td>
-        <td>Anonymous traffic statistics</td>
-        <td>Pages, referrer, device type; no cookies</td>
-        <td>Per that service's settings</td>
-        <td>Choose “Necessary only”</td>
-      </tr>
     </tbody>
   </table>
   </div>
-  <p class="small muted">Exact periods depend on each tool's settings. Links to their terms are in the <a href="/en/#policies">Policies and rules</a> section.</p>
-
-  <h3>Session replay</h3>
-  <p>Microsoft Clarity and Yandex Metrica Webvisor record page interactions (clicks, scrolling, mouse movement) to find layout and interaction problems. Text typed into form fields is masked, so passwords, email addresses and other text are not recorded. Both are off by default and start only if you allow anonymous statistics.</p>
-
-  <h3>Meta Pixel</h3>
-  <p>Meta Pixel sends page view events to Meta to help understand traffic sources. It is off by default.</p>
+  <p class="small muted">Exact periods depend on each tool's settings.</p>
 
   <h3>What does not happen</h3>
   <ul>
-    <li>Email, name, account ID or synced bookmark content obtained through Google, Microsoft or Yandex authorisation is never sent to any analytics tool.</li>
+    <li>Email, name, account ID or synced bookmark content from sign-in is never sent to any analytics tool.</li>
     <li>Synced bookmarks are not used for advertising or to train general AI models.</li>
-    <li>The sign-in page, account settings page and payment page load neither Meta Pixel nor session replay.</li>
+    <li>The sign-in page, account settings page and payment page load no analytics scripts.</li>
     <li>Analytics data is not linked to your account.</li>
   </ul>
 
@@ -313,7 +255,7 @@ footer.site a:hover{color:var(--link)}
 
   <h2>14. Cookie preference control</h2>
   <p>A bar at the bottom of the page offers two choices: “Necessary only” and “Allow anonymous statistics”. The choice is stored in your browser and you are asked again after 180 days. The “Cookie preferences” link in the footer reopens it at any time.</p>
-  <p>With “Necessary only”, analytics, session replay and Meta Pixel do not load. “Allow anonymous statistics” only covers analytics; it does not affect sign-in or account data.</p>
+  <p>With “Necessary only”, analytics tools do not load. “Allow anonymous statistics” only covers analytics; it does not affect sign-in or account data.</p>
   <div class="note">
     <p>You can change it here right now:</p>
     <div class="cookie-actions">
@@ -346,7 +288,7 @@ footer.site a:hover{color:var(--link)}
 </div>
 
 <div class="cookie-bar" id="cookie-bar" hidden>
-  <p>This site loads only strictly necessary local storage by default. Analytics and session replay start only if you allow anonymous statistics.</p>
+  <p>This site loads only strictly necessary local storage by default. Analytics starts only if you allow anonymous statistics.</p>
   <div class="cookie-actions">
     <button type="button" data-consent="necessary">Necessary only</button>
     <button type="button" class="primary" data-consent="analytics">Allow anonymous statistics</button>

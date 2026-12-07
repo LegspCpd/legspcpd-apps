@@ -90,33 +90,15 @@ footer.site a:hover{color:var(--link)}
   <p>LegspCpd Apps 由我个人运营，域名是 <span class="mono">apps.legspcpd.top</span>，是我自己的一些网络工具和服务的入口。具体提供什么，以各服务页面为准。</p>
 
   <h2>第三方登录</h2>
-  <p>只有部分服务提供 Google、Microsoft、Yandex 登录，其余服务用邮箱注册，或者根本不需要登录。</p>
-  <p>用第三方账号登录时，我只读取下面这些基础资料，用来认出你的账号、显示昵称和头像。</p>
-  <div class="table-wrap">
-  <table>
-    <thead>
-      <tr><th>平台</th><th>申请的权限</th><th>拿到的资料</th><th>用途</th></tr>
-    </thead>
-    <tbody>
-      <tr><td>Google</td><td><code>openid</code> <code>email</code> <code>profile</code></td><td>账号 ID、邮箱、姓名、头像</td><td>识别账号，显示昵称和头像</td></tr>
-      <tr><td>Microsoft</td><td><code>openid</code> <code>profile</code> <code>email</code> <code>User.Read</code></td><td>账号 ID、邮箱、姓名、头像</td><td>识别账号，显示昵称和头像</td></tr>
-      <tr><td>Yandex</td><td><code>login:email</code> <code>login:info</code></td><td>账号 ID、邮箱、姓名、头像</td><td>识别账号，显示昵称和头像</td></tr>
-    </tbody>
-  </table>
-  </div>
-  <p>登录只读取基础资料，用来识别账号和显示昵称、头像，不读取邮件、网盘、日历、通讯录等其他数据。</p>
+  <p>部分服务可以用第三方账号登录，其余服务用邮箱注册，或者不需要登录。</p>
+  <p>登录只读取账号标识、邮箱、姓名和头像，用来识别账号和显示昵称。不读取邮件、网盘、日历、通讯录等其他数据。</p>
   <p>部分服务在你自己开启同步后，会把浏览器本地的收藏夹同步到账号，用来在设备之间保持一致。不同步浏览历史、密码和表单。详见<a href="/privacy/#extra-scopes">隐私政策</a>。</p>
-  <p>想撤销授权，可以在各平台自己的页面里操作：</p>
-  <ul>
-    <li>Google：<a href="https://myaccount.google.com/permissions" rel="noopener">账号的第三方授权管理页</a></li>
-    <li>Microsoft：<a href="https://account.live.com/consent/Manage" rel="noopener">Microsoft 账号的应用和网站管理页</a></li>
-    <li>Yandex：<a href="https://id.yandex.com/security/apps" rel="noopener">Yandex ID 的第三方应用页</a></li>
-  </ul>
+  <p>想撤销授权，在登录时用的那个平台的账号设置里，找到已授权的应用并移除。</p>
 
   <h2>数据怎么用</h2>
   <ul>
     <li>不出售用户数据，不把数据用于广告投放。</li>
-    <li>Google 部分：LegspCpd Apps 对从 Google API 获取的信息的使用和转移，将遵守 Google API 服务用户数据政策，包括有限使用要求。</li>
+    <li>通过第三方接口获取的信息，只用于提供和改进你使用的功能，不用于广告，不转让给第三方。</li>
     <li>不使用任何平台的 API 生成、传播或处理未经当事人同意的私密图像，包括 AI 生成的内容。</li>
   </ul>
   <p>更细的说明，包括收集哪些信息、保存多久、怎么删除，都在<a href="/privacy/">隐私政策</a>里。</p>
@@ -126,7 +108,7 @@ footer.site a:hover{color:var(--link)}
   <p>退款规则、重复扣费和支付未到账的处理方式，见<a href="/terms/#payment">服务条款的付费服务部分</a>。</p>
 
   <h2 id="policies">政策与规则</h2>
-  <p>下面是我在运营中参照的法规和平台政策。名称可以直接点开，链接到官方页面。</p>
+  <p>下面是我在运营中参照的法规。名称可以直接点开。</p>
 
   <h3>中国大陆法律法规</h3>
   <ul>
@@ -138,20 +120,6 @@ footer.site a:hover{color:var(--link)}
     <li><a href="https://www.gov.cn/gongbao/content/2021/content_5602020.htm" rel="noopener">《网络交易监督管理办法》</a>：要求网络交易经营者公示信息、保护个人信息。</li>
     <li><a href="https://www.cac.gov.cn/2023-10/24/c_1699806932316206.htm" rel="noopener">《未成年人网络保护条例》</a>：规定未成年人使用网络服务的保护要求，对应本站的注册和付费。</li>
     <li><a href="https://www.cac.gov.cn/2024-03/22/c_1712776611775634.htm" rel="noopener">《促进和规范数据跨境流动规定》</a>：数据出境的相关规则。本站数据存放在中国大陆以外，按此参考说明。</li>
-  </ul>
-
-  <h3>平台政策</h3>
-  <ul>
-    <li><a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API 服务用户数据政策</a>：规定从 Google API 获取的数据怎么使用，含有限使用要求。本站按此执行。</li>
-    <li><a href="https://policies.google.com/privacy" rel="noopener">Google 隐私权政策</a>：Google 自己怎么处理数据。</li>
-    <li><a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google Analytics 退出插件</a>：不想被 Google Analytics 统计时，可以装这个浏览器插件。</li>
-    <li><a href="https://privacy.microsoft.com/privacystatement" rel="noopener">Microsoft 隐私声明</a>：Microsoft 自己怎么处理数据。</li>
-    <li><a href="https://www.microsoft.com/servicesagreement" rel="noopener">Microsoft 服务协议</a>：使用 Microsoft 账号和服务时适用的条款。</li>
-    <li><a href="https://clarity.microsoft.com/terms" rel="noopener">Microsoft Clarity 条款</a>：Clarity 这个访问统计工具的使用条款。</li>
-    <li><a href="https://yandex.com/legal/confidential/" rel="noopener">Yandex 隐私政策</a>：Yandex 自己怎么处理数据。</li>
-    <li><a href="https://yandex.com/legal/rules/" rel="noopener">Yandex 用户协议</a>：使用 Yandex 服务时适用的条款。</li>
-    <li><a href="https://yandex.com/legal/metrica_termsofuse/" rel="noopener">Yandex Metrica 使用条款</a>：Metrica 这个访问统计工具的使用条款。</li>
-    <li><a href="https://www.facebook.com/privacy/policy/" rel="noopener">Meta 隐私政策</a>：Meta 自己怎么处理数据。</li>
   </ul>
 
   <h2>联系</h2>
@@ -172,7 +140,7 @@ footer.site a:hover{color:var(--link)}
 </div>
 
 <div class="cookie-bar" id="cookie-bar" hidden>
-  <p>本站默认只加载必要的本地存储。你允许匿名统计之后，才会启用访问统计和会话回放。</p>
+  <p>本站默认只加载必要的本地存储。你允许匿名统计之后，才会启用访问统计。</p>
   <div class="cookie-actions">
     <button type="button" data-consent="necessary">仅必要</button>
     <button type="button" class="primary" data-consent="analytics">允许匿名统计</button>

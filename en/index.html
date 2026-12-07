@@ -93,6 +93,22 @@ footer.site a:hover{color:var(--link)}
   <h2>Third-party sign-in</h2>
   <p>Some services support third-party sign-in. Others use email registration, or need no sign-in at all.</p>
   <p>Sign-in reads only an account ID, email address, name and avatar, used to identify your account and show your name and avatar. It does not read mail, cloud drive, calendar, contacts or other data. See the <a href="/en/privacy/#extra-scopes">Privacy Policy</a>.</p>
+
+  <h3>Google sign-in</h3>
+  <p>Signing in with Google requests only the three scopes below. It does not request Gmail, Google Drive, Calendar or Contacts.</p>
+  <div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>Scope</th><th>Data received</th><th>Purpose</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><code>openid</code></td><td>Account ID</td><td>Identify the account</td></tr>
+      <tr><td><code>email</code></td><td>Email address</td><td>Identify the account, contact you</td></tr>
+      <tr><td><code>profile</code></td><td>Name, avatar</td><td>Show your nickname and avatar</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>The information is used only for sign-in and displaying your nickname, not for advertising, and is not transferred to third parties. LegspCpd Apps' use and transfer of information received from Google APIs will adhere to the Google API Services User Data Policy, including the Limited Use requirements. I do not use Google APIs to create, distribute or process non-consensual intimate imagery (NCII). Revoke at <a href="https://myaccount.google.com/permissions" rel="noopener">Google's third-party access page</a>.</p>
   <p>If you turn on sync in a service, bookmarks stored locally by the browser are synced to your account so devices stay consistent. Browsing history, passwords and form data are not synced. See the <a href="/en/privacy/#extra-scopes">Privacy Policy</a>.</p>
   <p>To revoke access, open the account settings of the provider you used and remove the app.</p>
 

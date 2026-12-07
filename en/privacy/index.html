@@ -98,6 +98,20 @@ footer.site a:hover{color:var(--link)}
   </ul>
 
   <h2>2. What I collect</h2>
+  <div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>Category</th><th>Content</th><th>Purpose</th><th>Retention</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Account</td><td>Email, nickname, password hash</td><td>Registration, sign-in, contact</td><td>While the account exists; deleted within 30 days after closure</td></tr>
+      <tr><td>Third-party sign-in</td><td>Account ID, email, name, avatar</td><td>Identify the account, show nickname</td><td>Same as above</td></tr>
+      <tr><td>Bookmark sync</td><td>URL, title, folder, modified time</td><td>Sync across devices</td><td>Deleted within 30 days after sync is turned off</td></tr>
+      <tr><td>Logs</td><td>IP, browser type, access time, request path</td><td>Security, troubleshooting</td><td>30 days</td></tr>
+      <tr><td>Orders</td><td>Order number, item or service, amount, payment status, transaction ID</td><td>Transactions, support</td><td>3 years</td></tr>
+    </tbody>
+  </table>
+  </div>
 
   <h3>2.1 Registration data</h3>
   <p>If you register with email, I store your email address, display name and a cryptographic hash of your password. The password itself is not stored and I cannot see it. Accounts created only through a third-party provider may have no password.</p>
@@ -201,7 +215,7 @@ footer.site a:hover{color:var(--link)}
   <p>LegspCpd Apps' use and transfer of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
   <p>The information is used only to provide and improve the sign-in and account features you use; not for advertising, including retargeting; not transferred to third parties except when necessary to provide a feature, to comply with law, or with your explicit consent; not read by humans except with your explicit consent, for security investigations, when required by law, or when aggregated and anonymised; not used to train general AI or machine learning models; and not used to create, distribute or process non-consensual intimate imagery (NCII).</p>
   <p>By stage: access happens only when you sign in and grant consent, through Google OAuth, for the three items above; use is limited to sign-in and account identification; storage is alongside your account data on my servers until the account is closed or you revoke access; sharing is none — no third-party sharing, no advertising, no profiling.</p>
-  <p>Data is kept until the account is closed or you revoke access. Revoke at <a href="https://myaccount.google.com/permissions" rel="noopener">Google's third-party access page</a>.</p>
+  <p>Data is kept until the account is closed or you revoke access. Revoke at <a href="https://myaccount.google.com/permissions" rel="noopener">Google's third-party access page</a>. To delete, close the account or email <a href="mailto:me@legspcpd.top">me@legspcpd.top</a>; requests are handled within 15 working days.</p>
 
   <h2 id="cookies">12. Cookies and analytics</h2>
   <p>To keep the services running and understand traffic, third-party platforms used by this site may collect and analyse some visit data (IP, device information, access time, page requests) under their own privacy policies. Analytics is not loaded by default.</p>

@@ -94,6 +94,22 @@ footer.site a:hover{color:var(--link)}
   <h2>第三方登录</h2>
   <p>部分服务可以用第三方账号登录，其余服务用邮箱注册，或者不需要登录。</p>
   <p>登录只读取账号标识、邮箱、姓名和头像，用来识别账号和显示昵称。不读取邮件、网盘、日历、通讯录等其他数据。详见<a href="/privacy/#extra-scopes">隐私政策</a>。</p>
+
+  <h3>Google 登录</h3>
+  <p>用 Google 账号登录时只申请下面三个权限，不申请 Gmail、Google Drive、日历、通讯录的权限。</p>
+  <div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>权限</th><th>拿到的资料</th><th>用途</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><code>openid</code></td><td>账号标识</td><td>识别账号</td></tr>
+      <tr><td><code>email</code></td><td>邮箱地址</td><td>识别账号、联系你</td></tr>
+      <tr><td><code>profile</code></td><td>姓名、头像</td><td>显示昵称和头像</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>这些信息只用于登录和显示昵称，不用于广告，不转让给第三方。LegspCpd Apps 对从 Google API 获取的信息的使用和转移，将遵守 Google API 服务用户数据政策，包括有限使用要求。不把 Google API 用于生成、传播或处理未经当事人同意的私密图像（NCII）。撤销授权：<a href="https://myaccount.google.com/permissions" rel="noopener">Google 账号的第三方授权页</a>。</p>
   <p>部分服务在你自己开启同步后，会把浏览器本地的收藏夹同步到账号，用来在设备之间保持一致。不同步浏览历史、密码和表单。详见<a href="/privacy/#extra-scopes">隐私政策</a>。</p>
   <p>想撤销授权，在登录时用的那个平台的账号设置里，找到已授权的应用并移除。</p>
 
